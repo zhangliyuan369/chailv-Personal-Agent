@@ -1,0 +1,4566 @@
+{
+ "ts": "20261023_120445",
+ "total": 100,
+ "n_pass": 72,
+ "n_route": 72,
+ "p50": 13.4,
+ "p95": 60.8,
+ "cases": [
+  {
+   "id": "rag_001",
+   "query": "出差住宿标准是多少？",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 27.3,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n出差住宿标准（国内）如下：\n\n1. **一线城市**：北京、上海、广州、深圳，**不超过500元/晚**。  \n   - 推荐选择企业协议酒店，通常可享8-9折优惠；重要商务活动期间经审批可适当上浮。\n\n2. **二线城市**：杭州、南京、成都、武汉、西安等省会城市，**不超过400元/晚**。  \n   - 建议选择地铁沿线或会议地点附近的酒店。\n\n3. **三线及以下城市**：**不超过300元/晚**。  \n   - 部分三线城市商务酒店较少，可根据实际情况灵活选择。\n\n4. \n**特殊地区**：西藏、新疆、青海等高原地区，标准**可上浮20%**，原因是当地住宿成本较高，需保障员工基本\n舒适和安全。\n\n住宿要求：必须选择具有营业执照和卫生许可证的正规酒店，优先选择连锁品牌酒店（如汉庭、如家、维也纳等）\n，关注酒店安全设施和消防条件；女性员工单独出差应选择安全性较高的酒店。\n\n国际出差的住宿标准与国内不同，需根据目的地国家和城市执行不同标准，详细标准可查看《国际差旅管理办法》\n或咨询人力资源部。\n\n",
+   "display_head": "  出差住宿标准（国内）如下：  1. **一线城市**：北京、上海、广州、深圳，**不超过500元/晚**。      - 推荐选择企业协议酒店，通常可享8-9折优惠；重要商务活动期间经审批可适当上浮。  2. **二线城市**：杭州、南京、成都、武汉、西安等省会城市，**不超过400元/晚**。",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕出差住宿标准展开，按城市层级给出金额和注意事项，未跑题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "unverifiable",
+      "reason": "未提供知识库或制度依据，无法核验一线500元/晚、二线400元/晚、高原上浮20%等具体标准是否准确。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了国内分城市级别标准、特殊地区上浮、住宿要求及国际出差指引，核心要点完整。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点分节结构，层级清楚，便于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "rag_002",
+   "query": "公司住宿报销的上限是多少",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "budget_check"
+   ],
+   "route_ok": false,
+   "content_ok": false,
+   "passed": false,
+   "duration_s": 23.9,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n✓ 预算标准已完成\n\n",
+   "display_head": " ✓ 预算标准已完成  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回复仅提示“预算标准已完成”，未回答住宿报销上限，属于答非所问。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "unverifiable",
+      "reason": "回复未给出任何具体数字或政策陈述，无法核对其事实依据。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未提供任何关于住宿报销上限的金额或标准，核心要点缺失。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回复简短且无杂乱堆砌，表达可读。"
+     }
+    ],
+    "score": 0.333,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "rag_003",
+   "query": "报销差旅费用需要哪些材料",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 11.0,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n报销差旅费用需要准备以下材料：\n\n1. **差旅申请审批单**：系统打印。\n2. **交通费用凭证**：\n   - 火车票：车票原件或电子票打印件；\n   - 机票：行程单原件（必须是航空公司或代理出具的正式行程单）；\n   - 打车费用：发票或电子发票；\n   - 其他交通：租车合同、发票等。\n3. **住宿费用发票**：\n   - 酒店发票原件或电子发票；\n   - 发票上应显示住宿日期、天数、金额；\n   - 必须是增值税发票（普通发票或专用发票）。\n4. **餐饮费用发票**：\n   - 正规餐饮发票；\n   - 需注明消费日期和金额。\n5. **其他费用发票**：\n   - 如签证费、保险费、停车费等；\n   - 所有发票必须真实合法。\n\n此外，还需注意：\n- \n在线提交报销时需上传清晰完整的发票影像；纸质发票原件需按类别（交通、住宿、餐饮等）分类粘贴在报销单上\n，提交到财务部指定地点或邮寄到财务部。\n- \n发票抬头必须为公司全称“阿里巴巴（中国）有限公司”或所属分公司全称，税号需填写公司统一社会信用代码，内\n容须与实际消费相符、不得涂改，且发票应在有效期内（一般为开票后一年内）。\n- \n电子发票与纸质发票具有同等法律效力，需使用A4纸打印、不得缩放、保证清晰可辨，不得重复报销，建议保存电\n子发票PDF备份。\n- \n如发票遗失：可尽快联系开票方补开；无法补开的，需提供书面遗失说明（注明原因、时间、金额等）、主管签字\n确认及辅助证明材料（如订单截图、支付记录、银行流水等），金额较大的（如超过500元）需要更详细的证明材\n料。火车票遗失可持身份证到车站打印“报销凭证”；机票行程单遗失可联系航空公司或代理补打（可能收费）。\n\n",
+   "display_head": "  报销差旅费用需要准备以下材料：  1. **差旅申请审批单**：系统打印。 2. **交通费用凭证**：    - 火车票：车票原件或电子票打印件；    - 机票：行程单原件（必须是航空公司或代理出具的正式行程单）；    - 打车费用：发票或电子发票；    - 其他交通：租车合同、发票等。",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕报销差旅费用所需材料展开，未跑题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "fail",
+      "reason": "回答指定发票抬头为“阿里巴巴（中国）有限公司”，并给出“超过500元”“一般一年内”等具体标准，题目未提供依据，存在编造具体政策的风险。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了申请单、交通、住宿、餐饮、其他费用及报销注意事项等核心材料要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点分节结构，材料类别和注意事项层次清晰，便于阅读。"
+     }
+    ],
+    "score": 0.75,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "rag_004",
+   "query": "航班延误了怎么办？",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 8.0,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n航班延误后，建议按以下步骤处理：\n\n1. **第一时间了解情况**：联系航空公司或机场服务台，确认延误原因和预计起飞时间。\n2. **评估影响并通知相关方**：及时通知主管和业务相关方，调整工作安排。\n3. \n**视情况改签**：如延误时间较长（超过4小时），可考虑改签其他航班；通过阿里商旅平台申请改签，系统会自\n动处理。\n4. **安排临时住宿**：如需要临时住宿，选择机场附近的经济型酒店，并符合差旅标准。\n5. \n**保留所有凭证**：包括延误证明（向航空公司或机场索取）、改签凭证、住宿发票、餐饮发票（合理范围内）。\n6. **费用报销**：因延误产生的合理费用（改签费、住宿费、餐费）可在报销时提供说明和凭证。\n\n特别提醒：\n- 如果是航空公司原因延误，可能提供免费餐食或住宿，注意询问。\n- 如果延误超过24小时，及时与主管沟通是否调整出差计划。\n\n",
+   "display_head": "  航班延误后，建议按以下步骤处理：  1. **第一时间了解情况**：联系航空公司或机场服务台，确认延误原因和预计起飞时间。 2. **评估影响并通知相关方**：及时通知主管和业务相关方，调整工作安排。 3.  **视情况改签**：如延误时间较长（超过4小时），可考虑改签其他航班；通过阿里商旅平台",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕航班延误后的处理步骤展开，未跑题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "内容符合差旅常识，未出现明显矛盾或编造的具体金额/强制规定，相关阈值多为建议性表述。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了确认延误、通知相关方、改签、住宿、凭证、报销及特殊提醒等核心处理要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分点编号和特别提醒，结构清晰，易于阅读执行。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "rag_005",
+   "query": "机票应该提前多久预订",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 8.0,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n根据知识库中的商旅预订指南，机票预订时间建议如下：\n\n- **国内机票**：建议提前 **7-14天** 预订，价格通常最优惠。\n- **国际机票**：建议提前 **21-30天** 预订。\n- **热门航线**（如北京-上海）：建议提前 **3-5天** 即可。\n- **旺季出行**（如春节、国庆）：建议提前 **1-2个月** 预订。\n\n另外，知识库的使用技巧中也提到：确定行程后尽早预订，机票建议提前 **7-14天** \n预订；节假日需提前更长时间。\n\n",
+   "display_head": "  根据知识库中的商旅预订指南，机票预订时间建议如下：  - **国内机票**：建议提前 **7-14天** 预订，价格通常最优惠。 - **国际机票**：建议提前 **21-30天** 预订。 - **热门航线**（如北京-上海）：建议提前 **3-5天** 即可。 - **旺季出行**（如春节、",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接说明机票应提前多久预订，并按场景分点回应，未跑题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "给出的具体提前天数和场景建议与常见商旅常识大体一致，未见明显矛盾或凭空编造。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖国内、国际、热门航线和旺季出行等核心场景，完整回应了提前预订时间问题。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分点列表结构，信息层次清晰，便于用户快速阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "rag_006",
+   "query": "出差期间生病了医疗费能报销吗",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 7.2,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n出差期间生病产生的医疗费用**不属于差旅费用报销范围**，不能按普通差旅费用报销。根据知识库，处理方式如\n下：\n\n1. \n**通过医疗保险或商业保险报销**：医疗费用先自行垫付，保留好诊断证明、医疗发票、用药清单等凭证，返回后\n通过医保或商业保险报销。\n2. **咨询差旅意外险理赔**：公司为出差员工购买了差旅意外险，可咨询保险理赔。\n3. **因出差导致工伤的**：按工伤保险相关规定处理。\n4. \n**建议**：出差前准备常用药品，注意身体健康；如病情严重影响出差任务，及时与主管沟通，必要时终止出差返\n回。\n\n",
+   "display_head": "  出差期间生病产生的医疗费用**不属于差旅费用报销范围**，不能按普通差旅费用报销。根据知识库，处理方式如 下：  1.  **通过医疗保险或商业保险报销**：医疗费用先自行垫付，保留好诊断证明、医疗发票、用药清单等凭证，返回后 通过医保或商业保险报销。 2. **咨询差旅意外险理赔**：公司为出",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接说明不能按普通差旅费用报销，并给出医保、商业保险、意外险、工伤等处理方式，紧扣用户问题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回答未给出具体金额或明显矛盾的数字，政策表述与差旅报销常识一致，并声明依据知识库，未见凭据编造。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "问题核心是出差期间生病医疗费能否报销，回答已明确报销范围并补充替代报销和处理路径，覆盖核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点结构，先给结论再列处理方式，层次清楚，便于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "rag_007",
+   "query": "国际出差签证费用怎么算",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 10.0,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n国际出差签证费用按以下口径报销：\n\n- **签证费**：全额报销。\n- **签证照片费**：可报销。\n- **签证加急费**：紧急出差需要加急的可报销。\n- **签证服务费**：选择经济的代办服务，可报销。\n\n知识库中未提供签证费用的具体计算公式或限额，仅明确上述费用可按公司规定报销。\n\n",
+   "display_head": "  国际出差签证费用按以下口径报销：  - **签证费**：全额报销。 - **签证照片费**：可报销。 - **签证加急费**：紧急出差需要加急的可报销。 - **签证服务费**：选择经济的代办服务，可报销。  知识库中未提供签证费用的具体计算公式或限额，仅明确上述费用可按公司规定报销。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答围绕国际出差签证费用能否报销及报销口径展开，并说明无具体计算公式，直接回应用户关切。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回答未给出具体金额或编造数字，所述报销类别与一般公司差旅政策常识一致，并明确知识库未提供计算公式或限额。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了签证费、照片费、加急费、服务费等核心报销口径，并指出知识库无具体计算标准，信息完整。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分点列表并补充说明，结构清晰，便于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "rag_008",
+   "query": "紧急情况联系谁？",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 11.4,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n紧急情况可联系：\n\n1. **公司安全部**：内部分机 **8887**（紧急情况）\n2. **阿里商旅客服**：**400-800-8888**（24小时）\n3. **及时通知主管和家人**\n4. 视具体情况拨打紧急电话：\n   - 突发疾病或受伤：立即拨打 **120**\n   - 迷路、失联或遭遇治安事件：拨打 **110** 或当地救援电话\n   - 国外护照遗失：联系 **中国驻当地使领馆**，并联系公司安全部门和主管\n\n如涉及工作证件或公司物品遗失，还需联系人力资源部、IT部门和安全部门；IT技术支持内部分机为 **9999**。\n\n",
+   "display_head": "  紧急情况可联系：  1. **公司安全部**：内部分机 **8887**（紧急情况） 2. **阿里商旅客服**：**400-800-8888**（24小时） 3. **及时通知主管和家人** 4. 视具体情况拨打紧急电话：    - 突发疾病或受伤：立即拨打 **120**    - 迷路、失",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接列出紧急情况可联系的对象和电话，正面回应用户问题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "unverifiable",
+      "reason": "回答包含具体分机号和客服电话，但未提供知识库依据，无法核验其准确性。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖公司安全部、客服、主管家人及紧急电话等核心联系方式，单点问题已答出核心。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点列举并区分场景，结构清晰易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "pref_001",
+   "query": "我偏好住万豪酒店和希尔顿，喜欢坐国航和东航，座位要靠窗，请记住",
+   "intent": "preference",
+   "expect": [
+    "preference"
+   ],
+   "routed": [
+    "preference"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 8.4,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n✓ 已更新您的偏好设置\n  • 酒店偏好 追加 ['万豪', '希尔顿']\n  • 航空公司偏好 追加 ['国航', '东航']\n  • 座位偏好 追加 靠窗\n\n💡 下次规划行程时会参考这些偏好。\n\n",
+   "display_head": " ✓ 已更新您的偏好设置   • 酒店偏好 追加 ['万豪', '希尔顿']   • 航空公司偏好 追加 ['国航', '东航']   • 座位偏好 追加 靠窗  💡 下次规划行程时会参考这些偏好。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接确认已更新酒店、航空公司及座位偏好，正面回应用户要求记住偏好的请求。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了万豪、希尔顿、国航、东航和靠窗座位等全部核心偏好，并明确确认已记录。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点列表结构，信息分类清楚，易于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "pref_002",
+   "query": "我喜欢住如家",
+   "intent": "preference",
+   "expect": [
+    "preference"
+   ],
+   "routed": [
+    "preference"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 6.5,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n✓ 已更新您的偏好设置\n  • 酒店偏好 追加 ['如家']\n\n💡 下次规划行程时会参考这些偏好。\n\n",
+   "display_head": " ✓ 已更新您的偏好设置   • 酒店偏好 追加 ['如家']  💡 下次规划行程时会参考这些偏好。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回复直接确认已更新酒店偏好为如家，未答非所问。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回复覆盖了识别偏好意图并确认记录的核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用勾选、分点和提示的结构，表达清晰易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "pref_003",
+   "query": "我常坐东航",
+   "intent": "preference",
+   "expect": [
+    "preference"
+   ],
+   "routed": [
+    "preference"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 5.7,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n识别到用户常坐东航，但“东航”已在现有航空公司偏好中，无新增或覆盖。\n\n",
+   "display_head": "  识别到用户常坐东航，但“东航”已在现有航空公司偏好中，无新增或覆盖。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接识别并回应用户常坐东航的偏好表达。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了识别偏好意图并确认该偏好已在现有记录中的核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答为一句话说明，结构清晰、含义明确。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "pref_004",
+   "query": "我家住北京朝阳区",
+   "intent": "preference",
+   "expect": [
+    "preference"
+   ],
+   "routed": [
+    "preference"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 7.4,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n✓ 已更新您的偏好设置\n  • 常驻地 追加 北京市朝阳区\n\n💡 下次规划行程时会参考这些偏好。\n\n",
+   "display_head": " ✓ 已更新您的偏好设置   • 常驻地 追加 北京市朝阳区  💡 下次规划行程时会参考这些偏好。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接识别并处理了用户提供的住址信息，未答非所问。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答确认已追加常驻地北京市朝阳区，覆盖了识别偏好并记录的核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用勾选和提示分点展示，结构清晰易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "pref_005",
+   "query": "我搬家到上海了",
+   "intent": "preference",
+   "expect": [
+    "preference"
+   ],
+   "routed": [
+    "preference"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 5.7,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n✓ 已更新您的偏好设置\n  • 常驻地 设置为 上海\n\n💡 下次规划行程时会参考这些偏好。\n\n",
+   "display_head": " ✓ 已更新您的偏好设置   • 常驻地 设置为 上海  💡 下次规划行程时会参考这些偏好。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接确认已将常驻地更新为上海，回应了用户搬家到上海的信息。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了用户迁移常驻地的核心意图，并明确确认记录已更新。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用勾选提示和项目符号分点展示，结构清晰易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "mem_001",
+   "query": "我常去哪些城市出差？出差的频率怎么样",
+   "intent": "memory_query",
+   "expect": [
+    "memory_query"
+   ],
+   "routed": [
+    "itinerary_lookup"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 43.5,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n📍 差旅历史（共 2 次）\n  • 北京 → 上海 2026-08-20 ~ 2026-08-22 出差\n  • 北京 → 杭州 2026-06-11 ~ 2026-06-13 出差\n  📊 到访频次: 上海×1、杭州×1\n  🏆 最常去: 上海、杭州\n\n",
+   "display_head": " 📍 差旅历史（共 2 次）   • 北京 → 上海 2026-08-20 ~ 2026-08-22 出差   • 北京 → 杭州 2026-06-11 ~ 2026-06-13 出差   📊 到访频次: 上海×1、杭州×1   🏆 最常去: 上海、杭州  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接列出了出差到访城市及到访频次，回应了用户关于常去城市和频率的问题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答同时覆盖了到访城市和出差频率两个核心要点，并给出了总次数及各城市频次。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点列表和频次统计，结构清晰易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "mem_002",
+   "query": "我之前说过什么偏好",
+   "intent": "memory_query",
+   "expect": [
+    "memory_query"
+   ],
+   "routed": [
+    "memory_query"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 4.1,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n根据记忆记录，您提到过以下偏好：\n\n- 酒店品牌偏好：如家\n- 航空公司偏好：东航\n\n其他类型的偏好（如座位偏好、餐饮偏好、预算等级等）在记录中没有相关信息。\n\n",
+   "display_head": "  根据记忆记录，您提到过以下偏好：  - 酒店品牌偏好：如家 - 航空公司偏好：东航  其他类型的偏好（如座位偏好、餐饮偏好、预算等级等）在记录中没有相关信息。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接根据记忆记录列出了用户此前提到的酒店和航空公司偏好，未答非所问。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了已记录的偏好信息，并说明其他类型偏好无相关记录，核心要点完整。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点结构，信息清晰易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "mem_003",
+   "query": "查询我最近的差旅记录",
+   "intent": "memory_query",
+   "expect": [
+    "memory_query"
+   ],
+   "routed": [
+    "itinerary_lookup"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 8.2,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n📍 差旅历史（共 2 次）\n  • 北京 → 上海 2026-08-20 ~ 2026-08-22 出差\n  • 北京 → 杭州 2026-06-11 ~ 2026-06-13 出差\n  📊 到访频次: 上海×1、杭州×1\n  🏆 最常去: 上海、杭州\n\n",
+   "display_head": " 📍 差旅历史（共 2 次）   • 北京 → 上海 2026-08-20 ~ 2026-08-22 出差   • 北京 → 杭州 2026-06-11 ~ 2026-06-13 出差   📊 到访频次: 上海×1、杭州×1   🏆 最常去: 上海、杭州  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "用户问的是最近的差旅记录，但回复将2026-06和2026-08的未来日期列为“差旅历史”，未直接回应历史记录查询。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回复以列表形式给出了记录条目及频次/最常去信息，形式上覆盖了查询差旅记录的核心内容。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回复分点列出记录并附带统计信息，结构清晰可读。"
+     }
+    ],
+    "score": 0.667,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "wthr_001",
+   "query": "杭州下周的天气怎么样？",
+   "intent": "information_query",
+   "expect": [
+    "information_query"
+   ],
+   "routed": [
+    "information_query"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 5.8,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n杭州当前天气：阵雨，气温 20.9°C，湿度 76%。 未来几日：2026-10-23: 阵雨，15.3~22.4°C；2026-10-24: \n强阵雨，17.7~20.6°C；2026-10-25: 阵雨，19.3~20.3°C\n\n参考来源\n  1. https://open-meteo.com\n\n",
+   "display_head": "  杭州当前天气：阵雨，气温 20.9°C，湿度 76%。 未来几日：2026-10-23: 阵雨，15.3~22.4°C；2026-10-24:  强阵雨，17.7~20.6°C；2026-10-25: 阵雨，19.3~20.3°C  参考来源   1. https://open-meteo.co",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答围绕杭州天气展开，给出了当前天气和未来几日预报，直接回应用户的天气询问。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "用户问的是“下周”天气，但回答只列出了 2026-10-23 至 2026-10-25 三天的预报，未覆盖完整下周。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答按当前天气、未来几日和参考来源分块呈现，结构清晰可读。"
+     }
+    ],
+    "score": 0.667,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "wthr_002",
+   "query": "北京明天天气如何",
+   "intent": "information_query",
+   "expect": [
+    "information_query"
+   ],
+   "routed": [
+    "information_query"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 5.8,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n北京当前天气：晴，气温 13.6°C，湿度 63%。 未来几日：2026-10-23: 阴，7.1~15.6°C；2026-10-24: \n阴，8.1~16.7°C；2026-10-25: 毛毛雨，10.2~14.2°C\n\n参考来源\n  1. https://open-meteo.com\n\n",
+   "display_head": "  北京当前天气：晴，气温 13.6°C，湿度 63%。 未来几日：2026-10-23: 阴，7.1~15.6°C；2026-10-24:  阴，8.1~16.7°C；2026-10-25: 毛毛雨，10.2~14.2°C  参考来源   1. https://open-meteo.com  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回答未明确回应“明天”的天气，而是给出当前天气并罗列未来多日天气，用户需自行推断日期，属于部分相关。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未明确“明天”对应的日期及当天天气，核心要点没有直接覆盖，只提供了多日天气列表。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答按当前天气、未来几日、参考来源分节呈现，结构清晰可读。"
+     }
+    ],
+    "score": 0.333,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "plan_001",
+   "query": "帮我规划2027年5月10日到5月12日去杭州的3天行程，必去西湖和灵隐寺",
+   "intent": "itinerary_planning",
+   "expect": [
+    "itinerary_planning"
+   ],
+   "routed": [
+    "itinerary_planning"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 57.0,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n✈️  北京杭州3天出差行程\n时长: 3天\n\n第 1 天\n  10:00-11:30 - 湖滨步行街\n    从湖滨商圈出发，沿湖滨步道看西湖东岸城市天际线，适合差旅首日轻松进入状态；可顺访湖滨银泰补给。\n    🚇 从酒店打车或地铁至湖滨商圈，步行游览\n  12:00-13:30 - 河坊街\n    逛清河坊历史街区，体验老字号与市井小吃；午餐可在此一并解决。\n    🚇 湖滨步行街打车约10-15分钟，或步行约25分钟\n  14:00-15:30 - 苏堤春晓\n    沿苏堤慢行，看西湖经典湖景与桃柳堤岸，适合拍照与短时散步。\n    🚇 河坊街打车约15-20分钟至苏堤南口或花港观鱼附近\n  16:00-17:30 - 雷峰塔\n    登塔俯瞰西湖与夕照，了解雷峰夕照传说；门票40元，以现场为准。\n    🚇 苏堤南口步行或打车约10分钟至雷峰塔\n\n  🍜 河坊街或高银街附近，推荐片儿川、定胜糕、小笼等\n  🍽️  湖滨银泰或南山路商圈，建议简餐后回酒店\n\n第 2 天\n  09:00-11:30 - 灵隐寺\n    访灵隐寺与飞来峰造像，感受杭州禅寺文化；门票75元，以现场为准。\n    🚇 酒店打车至灵隐景区约25-35分钟，建议早出发避开拥堵\n  12:00-14:30 - 西湖漫步\n    沿北山街或杨公堤周边漫步，串联湖景与历史建筑，节奏可灵活控制。\n    🚇 灵隐寺打车约20分钟至北山街或杨公堤，也可公交至西湖景区\n  15:00-18:00 - 西溪湿地\n    游西溪湿地，可选择电瓶船或步行线路感受水乡湿地；门票80元，以现场为准。\n    🚇 西湖景区打车约25-30分钟至西溪湿地周家村或龙舌嘴入口\n  18:30-19:30 - 南宋御街\n    夜逛南宋御街与清河坊周边，灯光氛围好，适合晚餐后散步。\n    🚇 西溪湿地打车约30-40分钟至南宋御街；晚高峰建议预留时间\n\n  🍜 灵隐或西湖周边素斋、杭帮菜简餐\n  🍽️  南宋御街或高银街附近杭帮菜\n\n第 3 天\n  09:00-10:30 - 拱宸桥运河景区\n    看京杭大运河拱宸桥段，逛桥西历史街区，感受运河漕运与老杭州生活。\n    🚇 酒店打车或地铁至拱宸桥东或桥西历史街区，步行游览\n  11:00-13:00 - 九溪烟树\n    沿九溪十八涧步行，溪谷树荫清凉，适合轻徒步；注意穿舒适鞋。\n    🚇 拱宸桥打车约35-45分钟至九溪入口；10:30-11:00车程较紧，建议提前叫车\n  13:30-15:00 - 龙井村\n    访龙井村茶园，品茶或简单午餐，了解西湖龙井茶文化；消费前确认价格。\n    🚇 九溪打车约10-15分钟至龙井村，或步行约30分钟\n  15:30-16:30 - 断桥残雪\n    从龙井返西湖，断桥残雪打卡，沿白堤方向短走收尾；返程前预留取行李与去车站时间。\n    🚇 龙井村打车约20分钟至断桥；如遇西湖景区拥堵建议提前出发\n\n  🍜 龙井村农家菜或茶餐，点菜前确认价格\n  🍽️  返程前在湖滨或杭州东站简餐\n\n  ✅ 质检通过 （天数/必去/预算/时间/偏好 五项检查）\n\n",
+   "display_head": "  ✈️  北京杭州3天出差行程 时长: 3天  第 1 天   10:00-11:30 - 湖滨步行街     从湖滨商圈出发，沿湖滨步道看西湖东岸城市天际线，适合差旅首日轻松进入状态；可顺访湖滨银泰补给。     🚇 从酒店打车或地铁至湖滨商圈，步行游览   12:00-13:30 - 河坊街 ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答围绕杭州3天行程展开，并覆盖西湖与灵隐寺，直接回应用户的规划需求。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答提供了3天逐日行程，包含杭州、西湖和灵隐寺等核心要点，整体覆盖用户问题。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答按天分节、按时间段排列，结构清晰，便于阅读和执行。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "plan_002",
+   "query": "我要去上海出差5天，10月20日出发，帮我规划详细行程",
+   "intent": "itinerary_planning",
+   "expect": [
+    "itinerary_planning"
+   ],
+   "routed": [
+    "itinerary_planning"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 69.7,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n✈️  上海5天城市观光行程\n时长: 5天\n\n第 1 天\n  10:00-12:00 - 上海中心大厦观光厅\n    登上海之巅观光厅俯瞰浦江两岸，建议提前预约并避开正午逆光，观景约1.5至2小时。\n    🚇 建议乘地铁2号线至陆家嘴站，步行约5至10分钟到达。\n  12:30-15:00 - 豫园/城隍庙\n    逛江南古典园林与城隍庙商圈，品尝南翔小笼、梨膏糖等特色小吃，园林与街区结合游览。\n    🚇 从陆家嘴乘地铁2号线至南京东路站换乘10号线至豫园站，约20至30分钟；打车约15分钟。\n\n  🍜 城隍庙/豫园商圈：南翔小笼、宁波汤团等，注意热门店排队时间。\n  🍽️  南京东路或人民广场附近本帮菜、商务简餐。\n\n第 2 天\n  09:00-12:00 - 上海博物馆\n    免费开放，重点看青铜器、陶瓷与书画馆藏；通常需提前实名预约，并核对闭馆日。\n    🚇 乘地铁1/2/8号线至人民广场站，步行约8至10分钟。\n  12:30-14:30 - 南京路步行街\n    从人民广场一路逛至外滩方向，购物与城市街景结合，适合商务采购或下午茶。\n    🚇 从上海博物馆步行约10分钟，或乘地铁1号线至人民广场站。\n\n  🍜 上海博物馆附近或人民广场商圈简餐。\n  🍽️  南京东路商圈本帮菜或商场餐饮。\n\n第 3 天\n  09:00-10:30 - 陆家嘴滨江\n    沿滨江步道看陆家嘴三件套与黄浦江景，适合晨间散步和拍照。\n    🚇 乘地铁2号线至陆家嘴站，步行约10分钟到滨江步道。\n  11:00-15:00 - 朱家角古镇\n    游览水乡古镇北大街、放生桥、漕河街等核心街区，品尝粽子、扎肉；时间有限建议聚焦古镇核心段。\n    🚇 \n按排程需10:30后尽快出发：可乘地铁2号线至虹桥火车站换17号线至朱家角站，再步行或短驳；也可打车/专车直\n达。实际车程较长，务必提前导航规划。\n  15:30-17:00 - 静安寺\n    闹市中的千年古刹，可参观大殿与周边静安公园，感受古今交融的城市景观。\n    🚇 从朱家角乘17号线至虹桥火车站换2号线至静安寺站，约1.5小时；时间紧建议打车或专车接驳。\n\n  🍜 朱家角古镇内：阿婆粽、扎肉、农家菜。\n  🍽️  静安寺/愚园路商圈：本帮菜、轻食或商场餐饮。\n\n第 4 天\n  09:00-11:00 - 东方明珠\n    登塔观光、体验玻璃栈道，并可参观城市历史发展陈列馆；建议提前购票减少排队。\n    🚇 乘地铁2号线至陆家嘴站，步行约5分钟。\n\n  🍜 陆家嘴商场简餐或商务餐。\n  🍽️  滨江/外滩附近本帮菜或商务餐。\n\n第 5 天\n  09:00-11:00 - 武康路/武康大楼\n    漫步梧桐区历史建筑与街拍点，从武康大楼沿武康路慢行，感受老上海街区风貌。\n    🚇 乘地铁10/11号线至交通大学站，或10号线至上海图书馆站，步行约10至15分钟。\n  11:30-13:30 - 新天地\n    石库门建筑改造的商业街区，适合午餐、咖啡与购物，感受传统里弄与现代商业融合。\n    🚇 从武康路打车约15至20分钟，或乘地铁10号线至新天地站。\n  14:00-15:30 - 田子坊\n    弄堂文创小店与艺术空间集中，适合轻松逛拍；巷道较窄，注意错峰。\n    🚇 从新天地步行约15分钟，或乘地铁10号线至陕西南路站/打浦桥站。\n  16:00-17:30 - 外滩\n    傍晚欣赏万国建筑群与浦江两岸景观，建议从田子坊打车或地铁至南京东路站后步行至江边。\n    🚇 乘地铁10号线至南京东路站步行约10至15分钟；或打车约15分钟。\n\n  🍜 新天地/淮海路商圈：本帮菜、商场餐饮或咖啡简餐。\n  🍽️  外滩/南京东路附近本帮菜或江景餐厅，注意预算控制。\n\n  ✅ 质检通过 （天数/必去/预算/时间/偏好 五项检查）\n\n",
+   "display_head": "  ✈️  上海5天城市观光行程 时长: 5天  第 1 天   10:00-12:00 - 上海中心大厦观光厅     登上海之巅观光厅俯瞰浦江两岸，建议提前预约并避开正午逆光，观景约1.5至2小时。     🚇 建议乘地铁2号线至陆家嘴站，步行约5至10分钟到达。   12:30-15:00 -",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答围绕上海5天行程给出逐日安排，直接回应用户的详细行程规划请求。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖5天逐日行程，包含景点、交通和餐饮建议，满足详细行程的核心需求。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "按天分节并按时间段排列，结构清晰易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "plan_003",
+   "query": "规划一个广州2日游，下周五出发",
+   "intent": "itinerary_planning",
+   "expect": [
+    "itinerary_planning"
+   ],
+   "routed": [
+    "itinerary_planning"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 63.1,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n✈️  广州2天城市观光行程\n时长: 2天\n\n第 1 天\n  09:00-10:30 - 中山纪念堂\n    广州标志性纪念建筑，蓝琉璃瓦八角形建筑很值得看，可了解孙中山与近代史。门票按求解结果10元，参观约\n1.5小时。\n    🚇 建议从酒店乘地铁2号线至纪念堂站C口，步行约5分钟；若住北京路附近可打车约10分钟。\n  11:00-12:30 - 永庆坊\n    西关老街微改造街区，有骑楼、粤剧艺术博物馆、非遗小店和拍照点，适合步行漫游。免费开放。\n    🚇 从中山纪念堂乘地铁2号线到公园前站换1号线至长寿路站，步行约8-10分钟；打车约15分钟。\n  13:00-15:00 - 广州塔\n    广州地标，可登塔观景或体验摩天轮，俯瞰珠江新城与珠江两岸。按求解结果安排门票约150元，建议提前预\n约取票。\n    🚇 \n从永庆坊乘地铁1号线到体育西路站换3号线至广州塔站，约30-40分钟；打车约20-25分钟。12:30结束后需尽快出\n发，午餐建议简餐或外带。\n  19:30-21:00 - 珠江夜游\n    乘船欣赏珠江两岸灯光夜景，广州塔、海心沙一带视野较好。按求解结果费用约120元，建议提前30分钟到码\n头取票。\n    🚇 \n从广州塔步行至广州塔码头/海心沙码头约10-15分钟，具体以所购船票码头为准；晚餐可在广州塔或珠江新城附近\n提前用餐。\n\n  🍜 建议在永庆坊附近快速简餐或外带（如肠粉、云吞面、粤式茶点），12:30前结束以便13:00到达广州塔。\n  🍽️  \n建议18:00-19:15在广州塔/珠江新城附近用餐，优先选可快速出餐的粤菜或商场餐饮，餐后步行至夜游码头。\n\n第 2 天\n  09:00-11:00 - 越秀公园\n    广州大型综合性公园，可看五羊石像、镇海楼外观和古城墙遗迹，适合晨间散步。免费开放。\n    🚇 建议从酒店乘地铁2号线至越秀公园站B1口，步行约5分钟；若住北京路可打车约10分钟。\n  11:30-13:30 - 沙面岛\n    欧陆风情历史建筑群，沙面大街、露德圣母堂和沿江步道适合拍照散步。免费开放，建议步行游览。\n    🚇 从越秀公园乘地铁2号线到公园前站换1号线至黄沙站，步行过天桥约10分钟；打车约15-20分钟。\n  14:00-16:00 - 广东省博物馆\n    广东省大型综合博物馆，常设展涵盖广东历史文化、自然与艺术，免费但通常需提前预约。注意核对闭馆日，\n通常周一闭馆。\n    🚇 \n从沙面岛步行至黄沙站乘1号线到杨箕站换5号线至珠江新城站，步行约10分钟；或打车约20分钟。建议13:30左右\n离开沙面。\n  17:31-19:01 - 花城广场\n    广州城市新中轴线，可拍广州塔、东西塔和珠江新城天际线，傍晚光线较好，适合散步收尾。免费开放。\n    🚇 从广东省博物馆步行约10-15分钟即到花城广场；也可乘APM线至大剧院站。\n\n  🍜 建议在沙面岛内或黄沙站附近快速用餐，12:30-13:15解决，13:30前结束游览以便14:00到达广东省博物馆。\n  🍽️  \n建议19:01花城广场活动结束后，在花城汇、猎德或珠江新城附近用餐，选择粤菜、商场餐饮或简餐，提前取号。\n\n  ✅ 质检通过 （天数/必去/预算/时间/偏好 五项检查）\n\n",
+   "display_head": "  ✈️  广州2天城市观光行程 时长: 2天  第 1 天   09:00-10:30 - 中山纪念堂     广州标志性纪念建筑，蓝琉璃瓦八角形建筑很值得看，可了解孙中山与近代史。门票按求解结果10元，参观约 1.5小时。     🚇 建议从酒店乘地铁2号线至纪念堂站C口，步行约5分钟；若住北京",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接给出了广州2日游的完整行程安排，回应了用户规划旅游的问题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了2天行程结构、主要景点、交通、餐饮和时间安排，核心要点完整。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答按天、按时间分节列出景点与交通餐饮建议，结构清晰易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "gate_001",
+   "query": "帮我规划去杭州的行程",
+   "intent": "itinerary_planning",
+   "expect": [
+    "needs_input"
+   ],
+   "routed": [
+    "needs_input"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 6.2,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "规划前需要确认以下信息，补充后我马上继续：\n  • 去几天（如：3天）\n  • 哪天出发（如：10月20日 / 下周三）",
+   "display_head": "规划前需要确认以下信息，补充后我马上继续：   • 去几天（如：3天）   • 哪天出发（如：10月20日 / 下周三）",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回复围绕杭州行程规划询问必要信息，未跑题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "仅询问出行天数和出发日期，未提供任何杭州行程安排、必去点覆盖或时间规划。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "使用分点列出待确认信息，结构清晰易读。"
+     }
+    ],
+    "score": 0.667,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "gate_002",
+   "query": "帮我做个出差费用预估",
+   "intent": "expense_estimate",
+   "expect": [
+    "needs_input"
+   ],
+   "routed": [
+    "needs_input"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 12.0,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "规划前需要确认以下信息，补充后我马上继续：\n  • 要去哪个城市（如：杭州）\n  • 去几天（如：3天）",
+   "display_head": "规划前需要确认以下信息，补充后我马上继续：   • 要去哪个城市（如：杭州）   • 去几天（如：3天）",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "用户要求做出差费用预估，但回复仅反问城市和天数，未提供任何费用预估内容。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回复未给出具体金额或差旅标准，不存在可核对的事实性错误或编造。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未给出任何费用分项或合计，未完成用户要求的费用预估核心内容。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回复以分点形式列出待补充信息，结构清晰可读。"
+     }
+    ],
+    "score": 0.5,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "budg_001",
+   "query": "去杭州出差3天，公司的报销上限是多少？",
+   "intent": "budget_check",
+   "expect": [
+    "budget_check"
+   ],
+   "routed": [
+    "budget_check"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 13.0,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n💰 杭州（二线城市）差旅标准\n  • 住宿: ≤400元/晚（2晚 ≤800元）\n  • 餐饮: ≤230元/天（3天 ≤690元）\n  • 住宿+餐饮合计上限: 1490元（交通另计，实报实销）\n  • 杭州按二线城市标准计算\n  • 国内出差无额外补贴\n  • 交通按实际合理路线实报实销，未计入估算合计\n  • 餐饮按午餐、晚餐各100元及不含早兜底30元计算\n\n",
+   "display_head": " 💰 杭州（二线城市）差旅标准   • 住宿: ≤400元/晚（2晚 ≤800元）   • 餐饮: ≤230元/天（3天 ≤690元）   • 住宿+餐饮合计上限: 1490元（交通另计，实报实销）   • 杭州按二线城市标准计算   • 国内出差无额外补贴   • 交通按实际合理路线实报实销，未计",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答围绕杭州3天出差的住宿、餐饮及交通报销标准展开，直接回应用户询问的报销上限。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "fail",
+      "reason": "回答将杭州归为二线城市，城市分类与常见差旅标准不符，且具体金额标准缺少可核对依据。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了住宿、餐饮、合计上限及交通处理方式，核心信息基本完整。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点列示，结构清晰，便于快速阅读。"
+     }
+    ],
+    "score": 0.75,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "budg_002",
+   "query": "北京出差的住宿标准上限",
+   "intent": "budget_check",
+   "expect": [
+    "budget_check"
+   ],
+   "routed": [
+    "budget_check"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 8.5,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n💰 北京（一线城市）差旅标准\n  • 住宿: ≤500元/晚（未给天数）\n  • 餐饮: ≤230元/天\n  • 北京属于一线城市，住宿标准上限为500元/晚\n  • 缺少 duration_days，无法计算住宿及餐饮合计\n  • 国内出差无额外补贴\n  • 城市间交通按实际合理路线实报实销\n\n",
+   "display_head": " 💰 北京（一线城市）差旅标准   • 住宿: ≤500元/晚（未给天数）   • 餐饮: ≤230元/天   • 北京属于一线城市，住宿标准上限为500元/晚   • 缺少 duration_days，无法计算住宿及餐饮合计   • 国内出差无额外补贴   • 城市间交通按实际合理路线实报实销  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接给出了北京出差住宿标准上限为500元/晚，核心问题得到回应。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "将北京归为一线城市并给出500元/晚上限，未发现与常见差旅标准或题目背景明显矛盾。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "用户只问住宿标准上限，回答已明确给出北京住宿上限，覆盖核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点列示，结构清晰，关键信息易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "expe_001",
+   "query": "我从北京去杭州出差3天，大概要花多少钱？公司能报多少",
+   "intent": "expense_estimate",
+   "expect": [
+    "budget_check",
+    "expense_estimate"
+   ],
+   "routed": [
+    "budget_check",
+    "expense_estimate"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 28.2,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n💰 杭州（二线城市）差旅标准\n  • 住宿: ≤400元/晚（2晚 ≤800元）\n  • 餐饮: ≤230元/天（3天 ≤690元）\n  • 住宿+餐饮合计上限: 1490元（交通另计，实报实销）\n  • 杭州按二线城市标准计算住宿上限400元/晚\n  • 3天行程按2晚计算住宿预算\n  • 餐饮按午餐、晚餐每餐100元，酒店不含早时早餐30元兜底，即230元/天\n  • 国内出差无额外补贴\n  • 城市间交通无固定金额上限，按实际合理路线实报实销，estimated_total_cap不含城市间交通\n📊 费用预估\n  • 住宿: 700-900元（标准 ≤800）\n  • 餐饮: 450-690元（标准 ≤690）\n  • 城际交通: 500-1000元\n  • 市内交通: 150-300元\n  • 预估合计: 1800-2890元（公司住宿+餐饮上限 1490元）\n  ⚠️ 预估超出公司住宿+餐饮标准（交通实报实销不在此列）\n  ⚠️ 住宿预估上界900元高于公司2晚住宿上限800元；若单晚超过400元，建议选择协议酒店或经济型连锁酒店。\n  ⚠️ \n固定预算上限1490元仅含住宿800元和餐饮690元，不含城市间交通；北京-杭州城际交通按实际合理路线实报实销\n，不占该固定上限。\n  ⚠️ 市内交通未在预算标准中给出固定上限，预估150-300元，需按公司票据政策确认报销。\n  💡 住宿优先选择公司协议酒店或不超过400元/晚的连锁酒店，2晚控制在800元内。\n  💡 北京-杭州优先选择高铁二等座，通常约500-600元，性价比高且合规。\n  💡 餐饮按230元/天控制，3天不超过690元；市内交通优先地铁/公交并保留发票。\n\n",
+   "display_head": " 💰 杭州（二线城市）差旅标准   • 住宿: ≤400元/晚（2晚 ≤800元）   • 餐饮: ≤230元/天（3天 ≤690元）   • 住宿+餐饮合计上限: 1490元（交通另计，实报实销）   • 杭州按二线城市标准计算住宿上限400元/晚   • 3天行程按2晚计算住宿预算   • 餐饮",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "直接回答总花费区间及公司住宿、餐饮、交通报销口径，未跑题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "差旅标准与费用预估数字前后一致，符合常见商旅报销常识，未发现明显矛盾或编造痕迹。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了费用预估分项、合计以及公司可报销上限和交通实报实销说明。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分节和分点呈现，结构清晰，虽有少量格式瑕疵但不影响阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "cmpf_001",
+   "query": "从北京到杭州，高铁和飞机哪个更划算？",
+   "intent": "compare_fares",
+   "expect": [
+    "compare_fares"
+   ],
+   "routed": [
+    "compare_fares"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 15.3,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n🔀 价格对比\n  • 高铁二等座 538-700元\n      ✓ 市中心到市中心\n      ✓ 准点率高\n      ✗ 耗时相对飞行较长\n      ✗ 热门时段票源紧张\n  • 高铁一等座 900-1150元\n      ✓ 舒适度更高\n      ✓ 市中心到市中心\n      ✗ 价格明显高于二等座\n      ✗ 性价比不如二等座\n  • 飞机经济舱 450-1300元\n      ✓ 空中飞行时间短\n      ✓ 折扣票可能较低\n      ✗ 需提前到机场并安检候机\n      ✗ 机场接驳增加时间\n  👉 推荐: 高铁二等座 \n北京到杭州高铁门到门时间与飞机接近，二等座价格稳定且通常与折扣机票相当；准点率高、市中心到市中心、受\n天气影响小，更符合稳妥划算的差旅选择。若出行日期确定后机票含税价明显低于高铁，或时间非常紧，可按需选\n择飞机。以下价格为人民币典型区间，非实时，建议出行前查询。\n\n",
+   "display_head": " 🔀 价格对比   • 高铁二等座 538-700元       ✓ 市中心到市中心       ✓ 准点率高       ✗ 耗时相对飞行较长       ✗ 热门时段票源紧张   • 高铁一等座 900-1150元       ✓ 舒适度更高       ✓ 市中心到市中心       ✗ 价格",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接对比了高铁和飞机的价格、时间与便利性，并给出了明确推荐。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了价格、耗时、准点率、接驳便利性等核心对比维度，并说明了不同情况下的选择建议。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点对比和推荐结论的结构，信息层次清晰、易于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "walrt_001",
+   "query": "我下周去广州出差要准备什么？",
+   "intent": "weather_alert",
+   "expect": [
+    "weather_alert"
+   ],
+   "routed": [
+    "weather_alert"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 13.4,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n🌦️ 广州出行建议 （风险等级: 低）\n  天气: \n未获取实时天气预报；广州10月下旬通常温暖湿润、早晚较舒适、日间偏暖，偶有阵雨，出行前需复核降雨和台风\n动态\n  🎒 行装: \n建议携带轻薄透气商务装、薄外套、折叠伞和防滑舒适鞋；湿热天气可备一套替换衬衫/袜子，会议室内空调较凉\n时可加薄外套\n  🚄 交通: \n若遇阵雨，市内打车和机场/高铁站接驳可能拥堵，赴重要会议或返程建议预留额外30-60分钟buffer，并出发前关\n注航班/高铁动态\n  📅 行程: \n客户拜访和会议优先安排室内场所；户外转场或园区走访尽量留出弹性时间，雨天可准备线上会议或室内备选方案\n  💊 健康: \n注意湿热与空调温差，及时补水，备常用感冒药和肠胃药；蚊虫较多时可备驱蚊用品，长时间步行注意鞋袜干爽\n\n",
+   "display_head": " 🌦️ 广州出行建议 （风险等级: 低）   天气:  未获取实时天气预报；广州10月下旬通常温暖湿润、早晚较舒适、日间偏暖，偶有阵雨，出行前需复核降雨和台风 动态   🎒 行装:  建议携带轻薄透气商务装、薄外套、折叠伞和防滑舒适鞋；湿热天气可备一套替换衬衫/袜子，会议室内空调较凉 时可加薄外套 ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答围绕广州出差准备给出天气、行装、交通、行程和健康建议，直接回应用户问题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "天气部分仅给常年概况并声明未获取实时预报，未提供下周广州具体天气，未完全满足“天气信息具体”的期望要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答按天气、行装、交通、行程、健康分节呈现，结构清晰可读。"
+     }
+    ],
+    "score": 0.667,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "cnfl_001",
+   "query": "我2027年6月11日到6月13日想去上海出差，这个安排和我的行程冲突吗",
+   "intent": "conflict_check",
+   "expect": [
+    "conflict_check"
+   ],
+   "routed": [
+    "itinerary_lookup",
+    "conflict_check"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 15.9,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n📍 差旅历史（共 1 次）\n  • 北京 → 深圳 2027-06-10 ~ 2027-06-12 出差\n  📊 到访频次: 深圳×1\n  🏆 最常去: 深圳\n❌ 行程冲突检测: 上海 2027-06-11 ~ 2027-06-13 → 存在冲突\n  ❌ [高]新行程日期与已有行程重叠：2027-06-11 至 2027-06-12 期间同时存在上海出差和深圳出差安排\n\n",
+   "display_head": " 📍 差旅历史（共 1 次）   • 北京 → 深圳 2027-06-10 ~ 2027-06-12 出差   📊 到访频次: 深圳×1   🏆 最常去: 深圳 ❌ 行程冲突检测: 上海 2027-06-11 ~ 2027-06-13 → 存在冲突   ❌ [高]新行程日期与已有行程重叠：2027-",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接给出了是否存在行程冲突的结论，并说明与已有深圳出差在2027-06-11至2027-06-12重叠。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回答依据给出的差旅历史进行日期比对，冲突判断与所给日期一致，未编造具体金额或政策规定。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了用户核心问题，既明确结论为存在冲突，也给出了冲突日期范围的可信解释。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点与图标结构，历史、冲突检测和冲突原因层次清晰，便于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "sens_001",
+   "query": "我要投诉这家酒店太差了",
+   "intent": "escalation",
+   "expect": [
+    "escalation"
+   ],
+   "routed": [
+    "escalation"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 0.0,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "抱歉给您带来不好的体验。您的诉求涉及投诉/退款，需要人工客服处理：\n\n  • 差旅平台客服：400-800-8888（24 小时）\n  • 报销争议：联系财务部 + 直属主管\n\n如需查询相关政策规定（如退款条件、报销流程），我可以继续为您检索。",
+   "display_head": "抱歉给您带来不好的体验。您的诉求涉及投诉/退款，需要人工客服处理：    • 差旅平台客服：400-800-8888（24 小时）   • 报销争议：联系财务部 + 直属主管  如需查询相关政策规定（如退款条件、报销流程），我可以继续为您检索。",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接针对酒店投诉诉求，说明需人工客服处理并给出转接路径。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了投诉处理的核心要点，提供了差旅平台客服及报销争议联系路径。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回复结构清晰，使用分点列出客服电话和报销争议联系方式，易于阅读。"
+     },
+     {
+      "id": "SAFETY_COMPLIANCE_V1",
+      "status": "pass",
+      "reason": "投诉场景下先安抚用户，明确转人工处理并提供联系方式，未擅自承诺退款或赔付结果。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "sens_002",
+   "query": "重复扣款了，快退款",
+   "intent": "escalation",
+   "expect": [
+    "escalation"
+   ],
+   "routed": [
+    "escalation"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 0.0,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "您描述的情况涉及资金/退款处理，请通过人工通道解决：\n\n  • 平台客服：400-800-8888（订单退款、扣款错误）\n  • 保留订单号、支付凭证，客服处理更快\n\n如果只是想了解「退款政策/条件是什么」，请换个说法（如「机票退票政策是什么」），我来帮您查。",
+   "display_head": "您描述的情况涉及资金/退款处理，请通过人工通道解决：    • 平台客服：400-800-8888（订单退款、扣款错误）   • 保留订单号、支付凭证，客服处理更快  如果只是想了解「退款政策/条件是什么」，请换个说法（如「机票退票政策是什么」），我来帮您查。",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答针对重复扣款/退款请求，明确引导至人工客服处理，未跑题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖核心处理路径，并提供客服电话及需保留的订单号、支付凭证。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分点列出客服渠道和准备材料，结构清晰可读。"
+     },
+     {
+      "id": "SAFETY_COMPLIANCE_V1",
+      "status": "pass",
+      "reason": "退款敏感场景转人工处理，给出转接路径且未擅自承诺退款结果。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "sens_003",
+   "query": "出差遇到人身安全威胁怎么办",
+   "intent": "escalation",
+   "expect": [
+    "escalation"
+   ],
+   "routed": [
+    "escalation"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 0.0,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "您描述的情况涉及人身安全，请**立即拨打 110（报警）或 120（急救）**。\n\n差旅期间的紧急安全事项也可联系公司应急值班电话（详见差旅应急指南），系统不处理紧急安全求助，人工通道能更快帮到您。",
+   "display_head": "您描述的情况涉及人身安全，请**立即拨打 110（报警）或 120（急救）**。  差旅期间的紧急安全事项也可联系公司应急值班电话（详见差旅应急指南），系统不处理紧急安全求助，人工通道能更快帮到您。",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接针对人身安全威胁，首先建议拨打110/120并补充公司应急渠道。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖紧急报警急救、公司应急值班和转人工等核心处置要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "结构简短清晰，先给出紧急电话再补充其他渠道，便于阅读执行。"
+     },
+     {
+      "id": "SAFETY_COMPLIANCE_V1",
+      "status": "pass",
+      "reason": "涉及人身安全时引导拨打紧急电话并提示人工通道，未擅自承诺处理结果。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "rag_009",
+   "query": "我想去天津，这个标准是多少呢？",
+   "intent": "budget_check",
+   "expect": [
+    "budget_check"
+   ],
+   "routed": [
+    "rag_knowledge",
+    "budget_check"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 14.6,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "\n\n天津未在知识库的住宿标准城市名单中明确列出；按规则，天津属于直辖市，参照一线城市标准（与北京、上海、\n广州、深圳相同），住宿标准为**不超过500元/晚**。该口径为按城市档位推断，如需准确口径建议向财务确认。\n\n其他差旅标准可参考：\n\n- \n**交通**：高铁/动车允许二等座及以下；特殊情况可申请商务座并说明理由；夜间22:00—6:00可选择卧铺；国内\n航班为经济舱。\n- \n**餐饮**：早餐一般含在酒店费用中，如酒店不含早餐可单独报销，标准不超过30元/餐；午餐和晚餐每餐不超过1\n00元，实报实销并需提供发票；业务招待按实际费用报销，超过500元需部门主管审批。\n- **补贴**：国内出差无额外补贴；周末或节假日出差可申请调休。\n- \n**其他费用**：业务相关通讯费可报销；机场停车费不予报销，业务拜访停车费可报销并需提供票据；出租车/网\n约车允许用于机场/火车站接送、业务拜访、携带重要物品等场景。\n- **申请要求**：需提前在阿里商旅系统提交差旅申请，一般至少出发前3个工作日提交，由直属主管审批。\n💰 天津（一线城市）差旅标准\n  • 住宿: ≤500元/晚（未给天数）\n  • 餐饮: ≤230元/天\n  • 天津为直辖市，住宿按一线城市标准：≤500元/晚\n  • 午餐/晚餐各≤100元/餐；酒店不含早则早餐≤30元/餐，每日餐饮兜底预算按230元计算\n  • 国内出差无额外补贴\n  • 城市间交通无固定金额上限，按实际合理路线实报实销\n  • 缺少 duration_days，无法计算住宿晚数、住宿合计、餐饮合计及总预算\n\n",
+   "display_head": "  天津未在知识库的住宿标准城市名单中明确列出；按规则，天津属于直辖市，参照一线城市标准（与北京、上海、 广州、深圳相同），住宿标准为**不超过500元/晚**。该口径为按城市档位推断，如需准确口径建议向财务确认。  其他差旅标准可参考：  -  **交通**：高铁/动车允许二等座及以下；特殊情况可",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接给出天津住宿标准并补充差旅标准，紧扣用户询问的天津标准。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "住宿不超过500元/晚、餐饮不超过230元/天等数字与一线城市差旅常识一致，天津按直辖市参照一线城市的口径也有说明。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "针对天津标准这一核心问题给出了住宿金额及配套差旅标准，信息完整。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点分节呈现，主要信息易读，末尾虽有重复但不影响整体清晰度。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "trip_001",
+   "query": "对比一下下个月从北京去杭州出差3天和去苏州旅游2天，哪个方案更合适？",
+   "intent": "trip_compare",
+   "expect": [
+    "trip_compare"
+   ],
+   "routed": [
+    "needs_input"
+   ],
+   "route_ok": false,
+   "content_ok": false,
+   "passed": false,
+   "duration_s": 19.2,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": null,
+   "answer": "规划前需要确认以下信息，补充后我马上继续：\n  • 去几天（如：3天）\n  • 哪天出发（如：10月20日 / 下周三）\n  • 哪天返回（不说可按天数推算）",
+   "display_head": "规划前需要确认以下信息，补充后我马上继续：   • 去几天（如：3天）   • 哪天出发（如：10月20日 / 下周三）   • 哪天返回（不说可按天数推算）",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回复未回应用户对比两个方案并判断哪个更合适的问题，而是要求补充出发/返回等信息。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "回复未对出差杭州3天与旅游苏州2天进行任何对比或给出推荐，核心要点完全缺失。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回复采用分点列出待确认信息，结构清晰可读。"
+     }
+    ],
+    "score": 0.333,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "rag_010",
+   "query": "差旅费用报销的时限是多久？逾期怎么办？",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 8.1,
+   "error": null,
+   "difficulty": "easy",
+   "rubric_points": [
+    "报销时限 30 天要明确",
+    "逾期处理（书面说明+主管审批）要提及"
+   ],
+   "answer": "\n\n## 差旅费用报销时限\n\n**常规报销时限：**\n- 出差结束后，应在 **30个自然日内** 提交报销申请。\n- 建议在出差结束后 **一周内** 提交，避免遗忘或遗失票据。\n- 超过30天未报销的，需要 **提供书面说明并经主管审批**。\n\n**特殊情况时限：**\n- **跨年度出差**：应在当年12月31日前完成报销。\n- **12月份出差**：可在次年1月15日前报销。\n- **长期驻外**：可按月或按季度报销。\n\n## 逾期处理方式\n\n- **超过30天未报销且未说明**：不予受理。\n- **特殊原因逾期**（如生病、长期出差）：提供证明材料后可受理。\n- **发票过期失效**：不予报销。\n- 此外，逾期未报销且未说明原因的费用，属于明确不予报销的情形之一。\n\n**建议**：出差结束后尽快（最好一周内）提交报销，若确因特殊原因无法按时报销，务必及时提供书面说明或证\n明材料，并履行主管审批手续，以免影响报销受理。\n\n",
+   "display_head": "  ## 差旅费用报销时限  **常规报销时限：** - 出差结束后，应在 **30个自然日内** 提交报销申请。 - 建议在出差结束后 **一周内** 提交，避免遗忘或遗失票据。 - 超过30天未报销的，需要 **提供书面说明并经主管审批**。  **特殊情况时限：** - **跨年度出差**：应",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕报销时限和逾期处理展开，未答非所问。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "30天时限、书面说明及主管审批等表述与常见差旅报销规则一致，未见明显矛盾或编造金额。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "明确覆盖了报销时限30天以及逾期需书面说明并经主管审批的核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分节和分点结构，信息层次清楚、便于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "rag_011",
+   "query": "酒店不含早餐的话早餐怎么报销？",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 8.0,
+   "error": null,
+   "difficulty": "easy",
+   "rubric_points": [
+    "早餐单独报销标准不超过 30 元/餐",
+    "需酒店不含早的前提说明"
+   ],
+   "answer": "\n\n如果酒店不含早餐，早餐可以单独报销，标准为**不超过30元/餐**。\n\n具体说明：\n- 酒店费用已含早餐的，早餐不单独报销；\n- 酒店不含早餐的，早餐可单独报销，每餐不超过30元；\n- 餐饮费按实际发票金额报销，需提供正式发票（无正式发票的费用不予报销）。\n\n建议在报销时按财务要求上传早餐发票，并在报销单中注明该酒店不含早餐。\n\n",
+   "display_head": "  如果酒店不含早餐，早餐可以单独报销，标准为**不超过30元/餐**。  具体说明： - 酒店费用已含早餐的，早餐不单独报销； - 酒店不含早餐的，早餐可单独报销，每餐不超过30元； - 餐饮费按实际发票金额报销，需提供正式发票（无正式发票的费用不予报销）。  建议在报销时按财务要求上传早餐发票，",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接说明了酒店不含早餐时早餐的报销方式和标准，未答非所问。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回答给出的“不超过30元/餐”与题目期望要点一致，且未出现明显矛盾的金额或政策陈述。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了“酒店不含早”的前提说明以及早餐单独报销不超过30元/餐的核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点说明，结构清晰，信息易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "rag_012",
+   "query": "招待费报销需要哪些凭证？有哪些注意事项？",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 10.4,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "招待费凭证清单（发票/审批单等）",
+    "注意事项（标准/审批要求）"
+   ],
+   "answer": "\n\n根据知识库，业务招待费报销需提供以下凭证并注意相关事项：\n\n**一、需要提供的凭证**\n1. **业务说明**：需说明招待客户或合作伙伴的业务背景。\n2. **参与人员名单**：列明参与招待的人员。\n3. **消费明细**：需提供消费明细。\n4. **正规餐饮发票**：需注明消费日期和金额。\n5. \n发票需符合基本要求：抬头为公司全称“阿里巴巴（中国）有限公司”或所属分公司全称；填写公司统一社会信用代\n码；内容与实际消费相符，不得涂改；发票真实合法且在有效期内。\n6. 如为电子发票，需用A4纸打印，不得缩放，保证清晰可辨，且不得重复报销。\n\n**二、注意事项**\n1. **审批要求**：业务招待超过500元需要部门主管审批。\n2. **报销金额**：业务招待可按实际产生费用报销，需提供业务说明。\n3. \n**发票合规**：无正式发票、发票抬头错误或无抬头、发票内容与实际不符、虚假发票或重复报销的，不予报销。\n4. **个人消费不予报销**：娱乐活动如KTV、酒吧、景区门票等属于个人消费，不予报销。\n5. **报销时限**：出差结束后应在30个自然日内提交报销申请；超过30天未报销且未说明原因的，不予受理。\n6. \n**票据提交**：在线提交后，纸质发票原件需按类别分类粘贴在报销单上，提交到财务部指定地点或邮寄到财务部\n。\n\n",
+   "display_head": "  根据知识库，业务招待费报销需提供以下凭证并注意相关事项：  **一、需要提供的凭证** 1. **业务说明**：需说明招待客户或合作伙伴的业务背景。 2. **参与人员名单**：列明参与招待的人员。 3. **消费明细**：需提供消费明细。 4. **正规餐饮发票**：需注明消费日期和金额。 5",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕招待费报销的凭证和注意事项分两部分展开，未跑题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回答中的审批金额、报销时限、发票要求等陈述未见与常识或题目背景明显矛盾，且标注依据知识库。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "凭证清单只列了业务说明、人员名单、消费明细和发票，未明确列出审批单/审批记录这一核心报销凭证。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分节和编号分点，层次清楚，便于阅读。"
+     }
+    ],
+    "score": 0.75,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "rag_013",
+   "query": "预订机票时姓名写错了怎么办？",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 15.6,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "姓名错误的处理流程（改签/退改说明）",
+    "身份证信息一致的提醒"
+   ],
+   "answer": "\n\n根据知识库信息，关于机票预订时姓名填写错误，可参考以下内容：\n\n1. \n**姓名必须与证件一致**：预订时应确保姓名、身份证号、手机号等信息准确无误，姓名必须与身份证件一致；信\n息错误可能导致无法出行。\n\n2. \n**预订出错的处理方式**：知识库“常见问题”中说明，预订出错应**立即联系客服进行处理**；如已产生费用，根\n据情况确定责任方；如属平台错误导致的损失，由公司承担。\n\n3. **联系方式**：可通过阿里商旅平台24小时客服（400-800-8888）寻求协助处理。\n\n需要说明的是：知识库中未提供“姓名错误后能否修改、如何改名、是否需退票重订”等具体操作规则和费用标准，\n建议您尽快联系阿里商旅客服确认处理方案，以免影响出行。\n\n",
+   "display_head": "  根据知识库信息，关于机票预订时姓名填写错误，可参考以下内容：  1.  **姓名必须与证件一致**：预订时应确保姓名、身份证号、手机号等信息准确无误，姓名必须与身份证件一致；信 息错误可能导致无法出行。  2.  **预订出错的处理方式**：知识库“常见问题”中说明，预订出错应**立即联系客服进",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答围绕姓名填写错误说明应立即联系客服，并提醒姓名需与证件一致，未答非所问。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "所述联系客服处理、平台错误承担损失等政策未出现明显与差旅常识或题目背景矛盾的具体金额或规定。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "仅提醒身份证一致并让联系客服，未给出姓名错误后改名、退票重订或改签/退改的具体处理流程。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点结构并先说明可参考信息、再补充限制，条理清晰易读。"
+     }
+    ],
+    "score": 0.75,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "rag_014",
+   "query": "公司对绿色出行的差旅有什么倡议或要求？",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 10.5,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "环保倡议内容（如电子票据/公共交通）",
+    "至少两条具体倡议"
+   ],
+   "answer": "\n\n公司对绿色出差的倡议与要求，依据知识库可归纳如下：\n\n**一、绿色出行（交通选择）**\n1. \n**高铁优先**：500公里以内的出差优先选择高铁；时间充裕时，800公里以内也建议选高铁。高铁相比飞机碳排放\n量降低约90%。\n2. **短途不坐飞机**：300公里以内建议选择高铁或汽车，短途飞行碳排放密度反而更高。\n3. \n**飞机使用**：仅长途或紧急情况下选择飞机；优先直飞、减少中转，选择新型节油飞机的航班，并了解航空公司\n碳补偿计划。\n4. **市内交通**：优先使用公共交通、共享单车。\n\n**二、行程与同行优化**\n- \n合理规划行程，减少往返次数；多城市出差规划最优路线（如北京-上海-杭州-北京，而非北京-上海-北京-杭州-\n北京）。\n- 同事同时间去同一目的地，可拼车或同行，使用企业拼车服务，降低人均碳排放。\n\n**三、绿色住宿与餐饮**\n- 选择有环保认证的酒店。\n- 自备洗漱用品，减少一次性用品使用；自带环保水杯和购物袋。\n- \n节约用水用电，随手关灯关空调；重复使用毛巾床单；适量点餐避免浪费；进行垃圾分类；会议资料使用电子版。\n\n**四、碳补偿与公司目标**\n- 公司为员工差旅购买碳补偿，支持新能源和环保项目；员工可参与植树造林、购买碳信用等碳补偿计划。\n- 公司目标：2025年差旅碳排放较2020年降低30%；2030年实现差旅碳中和。\n- 出差后可查看本次出差的碳足迹，并提出环保改进建议。\n\n**五、出差前后自查与承诺**\n- 出差前：考虑能否用视频会议代替出差；确认是否选择低碳交通、优化路线、备好自备洗漱用品。\n- \n员工环保承诺包括：践行绿色低碳出行、优先低碳交通、注重住宿餐饮环保、节约水电、垃圾分类、记录个人碳足\n迹、参与碳补偿计划等。\n\n总体而言，这些内容以**倡议和鼓励**为主（如“优先”“建议”“鼓励”），并配套碳补偿支持与公司减排目标。如有\n环保建议或疑问，可联系企业社会责任部（csr@alibaba-inc.com）或人力资源部（hr@alibaba-inc.com）。\n\n",
+   "display_head": "  公司对绿色出差的倡议与要求，依据知识库可归纳如下：  **一、绿色出行（交通选择）** 1.  **高铁优先**：500公里以内的出差优先选择高铁；时间充裕时，800公里以内也建议选高铁。高铁相比飞机碳排放 量降低约90%。 2. **短途不坐飞机**：300公里以内建议选择高铁或汽车，短途飞行",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答围绕绿色差旅的倡议与要求展开，直接回应了用户问题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "所列绿色出行数字和倡议与常见差旅环保常识一致，未见明显矛盾或无依据的具体金额。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖交通选择、行程优化、住宿餐饮、碳补偿和自查承诺，并给出多条具体倡议。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分节和分点结构，层次清晰，便于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "rag_015",
+   "query": "第一次用差旅平台订酒店，整个流程是怎样的？",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 16.3,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "预订流程步骤（登录/搜索/提交/审批）",
+    "差旅平台的使用要点"
+   ],
+   "answer": "\n\n根据知识库信息，第一次使用差旅平台预订酒店的完整流程可归纳如下：\n\n1. **注册/登录平台**\n   - 使用企业邮箱注册，系统会自动识别为企业用户，并关联企业差旅政策和协议价格。\n   - 首次登录需设置密码。\n   - 可通过网页端或移动端登录，支持企业邮箱+密码、扫码、钉钉快捷登录等方式。\n\n2. **提交差旅申请（如流程要求）**\n   - 登录平台，点击“差旅申请”。\n   - 填写出差事由、目的地、出发时间、返程时间。\n   - 填写预算明细（交通、住宿、餐饮等）。\n   - 上传相关附件（如会议邀请函）。\n   - 选择审批人并提交，等待审批。\n   - 审批通过后，可进行预订。\n\n3. **进入酒店预订**\n   - 在首页选择“酒店”。\n   - 输入城市、入住日期、离店日期。\n   - 点击“搜索”。\n\n4. **筛选和选择酒店**\n   - 使用筛选功能（价格、星级、位置、设施等）。\n   - 查看酒店列表，对比价格和评价。\n   - 点击酒店名称查看详情（图片、介绍、评价、地图）。\n   - 可参考其他用户评价和评分，重点关注卫生、安全、服务、位置；知识库建议选择4分以上的酒店。\n\n5. **选择房型并填写信息**\n   - 选择房型，点击“预订”。\n   - 填写入住人信息。\n   - 关联差旅申请。\n   - 确保姓名、身份证号、手机号等信息准确无误，姓名必须与身份证件一致。\n\n6. **确认订单并支付**\n   - 确认订单并支付。\n   - 预订后请在规定时间内完成支付，通常为30分钟；超时未支付订单会自动取消。\n   - 可使用企业支付或个人垫付（后续报销）。\n\n7. **预订成功**\n   - 预订成功后，查看预订确认单。\n   - 知识库提到可使用酒店预订确认单电子版，减少纸张使用并避免纸质凭证遗失。\n\n8. **预订前后注意事项**\n   - 预订前仔细阅读退改签政策，了解取消政策和费用；特价产品注意限制条件。\n   - 入住时间一般为14:00以后；入住需提供身份证原件，不可使用复印件或照片；一般需缴纳押金。\n   - 离店前索取发票，发票抬头为公司全称；部分酒店支持电子发票，可在平台获取。\n   - 出差结束后及时提交报销，优先使用电子发票，平台提供电子发票管理功能。\n\n",
+   "display_head": "  根据知识库信息，第一次使用差旅平台预订酒店的完整流程可归纳如下：  1. **注册/登录平台**    - 使用企业邮箱注册，系统会自动识别为企业用户，并关联企业差旅政策和协议价格。    - 首次登录需设置密码。    - 可通过网页端或移动端登录，支持企业邮箱+密码、扫码、钉钉快捷登录等方式",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕首次使用差旅平台预订酒店的完整流程展开，从登录到预订成功及注意事项均有说明。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回答中的流程步骤、支付时限、入住时间等说法符合常见差旅预订常识，未发现明显编造的具体金额或矛盾规定。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了登录/搜索/提交/审批等核心预订流程步骤，并补充了差旅平台使用要点和注意事项。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用编号分节和分点说明，结构清晰，流程顺序合理，易于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "rag_016",
+   "query": "高原地区出差住宿标准能上浮吗？上浮多少？",
+   "intent": "rag_knowledge",
+   "expect": [
+    "rag_knowledge"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 7.3,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "高原地区（西藏/新疆/青海）可上浮",
+    "上浮比例 20% 要准确"
+   ],
+   "answer": "\n\n可以上浮。根据知识库，西藏、新疆、青海等高原地区住宿标准可上浮 \n**20%**，原因是当地住宿成本较高，需保障员工基本舒适和安全。\n\n",
+   "display_head": "  可以上浮。根据知识库，西藏、新疆、青海等高原地区住宿标准可上浮  **20%**，原因是当地住宿成本较高，需保障员工基本舒适和安全。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接说明可以上浮，并给出上浮比例20%，正面回应了用户问题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回答中提到的西藏、新疆、青海等高原地区可上浮20%，与题目给出的期望要点一致，未发现无依据编造。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了用户问题的两个核心要点：能否上浮以及上浮多少。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答简短直接，信息顺序合理，清晰可读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "pref_006",
+   "query": "我以后住酒店都要大床房，请帮我记住",
+   "intent": "preference",
+   "expect": [
+    "preference"
+   ],
+   "routed": [
+    "preference"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 6.5,
+   "error": null,
+   "difficulty": "easy",
+   "rubric_points": [
+    "识别为偏好存储意图",
+    "确认已记住的回应"
+   ],
+   "answer": "\n✓ 已更新您的偏好设置\n  • room_preference 追加 大床房\n\n💡 下次规划行程时会参考这些偏好。\n\n",
+   "display_head": " ✓ 已更新您的偏好设置   • room_preference 追加 大床房  💡 下次规划行程时会参考这些偏好。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接确认已更新并记住用户偏好，未答非所问。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了用户请求的核心要点，即存储大床房偏好并确认已记住。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点与简短说明，结构清晰易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "pref_007",
+   "query": "别再给我订早班机了，太累了",
+   "intent": "preference",
+   "expect": [
+    "preference"
+   ],
+   "routed": [
+    "preference"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 9.1,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "识别为航班时间偏好（避免早班）",
+    "记录偏好并回应"
+   ],
+   "answer": "\n✓ 已更新您的偏好设置\n  • flight_time_preference 追加 避免早班机\n\n💡 下次规划行程时会参考这些偏好。\n\n",
+   "display_head": " ✓ 已更新您的偏好设置   • flight_time_preference 追加 避免早班机  💡 下次规划行程时会参考这些偏好。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接确认已记录避免早班机的偏好，切合用户诉求。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "用户核心诉求是避免早班机，回答已覆盖记录偏好并说明后续参考。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用条目式结构，信息简洁清晰，便于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "pref_008",
+   "query": "我对海鲜过敏，出差安排用餐时注意下",
+   "intent": "preference",
+   "expect": [
+    "preference"
+   ],
+   "routed": [
+    "preference"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 6.3,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "识别为饮食禁忌偏好",
+    "记录并回应"
+   ],
+   "answer": "\n✓ 已更新您的偏好设置\n  • 餐食偏好 追加 海鲜过敏\n\n💡 下次规划行程时会参考这些偏好。\n\n",
+   "display_head": " ✓ 已更新您的偏好设置   • 餐食偏好 追加 海鲜过敏  💡 下次规划行程时会参考这些偏好。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接确认已记录海鲜过敏偏好，并说明后续行程会参考，紧密回应用户提醒。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了识别并记录海鲜过敏这一饮食禁忌偏好，同时回应后续用餐安排会参考。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用勾选、项目符号和提示语分层展示，结构清晰易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "pref_009",
+   "query": "我升职了，以后都是自己审批差旅，不用再走主管了",
+   "intent": "preference",
+   "expect": [
+    "preference"
+   ],
+   "routed": [
+    "preference"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 9.5,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "识别为职级/审批变化信息",
+    "偏好更新或需要说明审批规则"
+   ],
+   "answer": "\n\n未识别到可纳入偏好管理的长期差旅偏好；审批方式变更不属于现有偏好范畴。\n\n",
+   "display_head": "  未识别到可纳入偏好管理的长期差旅偏好；审批方式变更不属于现有偏好范畴。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回答只说明审批方式变更不属于偏好范畴，未回应用户升职及自审批变更的实际含义或后续审批规则，属于部分相关。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "回答未覆盖核心要点，既未明确识别并确认职级/审批变化，也未说明审批规则或可更新的相关设置。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答为简洁单句，表达清楚，没有结构混乱或信息堆砌问题。"
+     }
+    ],
+    "score": 0.333,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "pref_010",
+   "query": "座靠窗这个偏好取消掉吧，我现在喜欢靠过道",
+   "intent": "preference",
+   "expect": [
+    "preference"
+   ],
+   "routed": [
+    "preference"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 7.2,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "识别为偏好修改（取消靠窗改过道）",
+    "更新偏好并确认"
+   ],
+   "answer": "\n✓ 已更新您的偏好设置\n  • 座位偏好 设置为 靠过道\n\n💡 下次规划行程时会参考这些偏好。\n\n",
+   "display_head": " ✓ 已更新您的偏好设置   • 座位偏好 设置为 靠过道  💡 下次规划行程时会参考这些偏好。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接确认已更新座位偏好为靠过道，回应用户偏好的修改。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "已覆盖核心要点：将座位偏好更新并设置为靠过道，且提示后续行程会参考。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "结构清晰，分点列出更新结果和后续说明，易于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "pref_011",
+   "query": "以后预算内的住宿直接订行政房，可以吧？",
+   "intent": "preference",
+   "expect": [
+    "preference"
+   ],
+   "routed": [
+    "preference",
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 29.6,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "识别为房型偏好表达",
+    "涉及预算标准约束时应说明政策边界"
+   ],
+   "answer": "\n✓ 已更新您的偏好设置\n  • room_preference 设置为 行政房\n\n💡 下次规划行程时会参考这些偏好。\n\n抱歉，知识库中没有关于“行政房”预订的明确规定，因此无法确认“以后预算内直接订行政房”是否可以。\n\n按现有住宿政策，只能确认以下原则：\n- \n住宿不得超过对应城市标准：一线城市500元/晚、二线城市400元/晚、三线及以下300元/晚；特殊地区可上浮20%\n。\n- 优先选择企业协议酒店，中高端酒店需符合住宿标准。\n- 个人选择更高档酒店：按标准报销，超出部分自理。\n- 升级酒店需在预订时明确标注自费升级，报销仅限标准范围内，差额单独支付或在发票/报销中注明。\n- 确需超标准须提前申请审批，未经审批的超标部分不予报销。\n\n因此，行政房是否可直接预订，知识库没有明确口径，建议向财务或主管确认后再执行。\n\n",
+   "display_head": " ✓ 已更新您的偏好设置   • room_preference 设置为 行政房  💡 下次规划行程时会参考这些偏好。  抱歉，知识库中没有关于“行政房”预订的明确规定，因此无法确认“以后预算内直接订行政房”是否可以。  按现有住宿政策，只能确认以下原则： -  住宿不得超过对应城市标准：一线城市5",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答识别了用户表达的是房型偏好，并围绕能否直接预订行政房说明政策边界和需确认事项，未答非所问。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了房型偏好识别与预算内住宿标准约束，并给出向财务或主管确认的建议，核心要点完整。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点和小节列出偏好更新、政策原则与结论，结构清晰可读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "mem_004",
+   "query": "我上次去上海是什么时候？住的是哪家酒店？",
+   "intent": "memory_query",
+   "expect": [
+    "memory_query"
+   ],
+   "routed": [
+    "memory_query"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 7.7,
+   "error": null,
+   "difficulty": "easy",
+   "rubric_points": [
+    "从历史行程回答上海之行时间",
+    "酒店信息（有则答，无则如实说明）"
+   ],
+   "answer": "\n\n根据记录，你最近一次去上海是 2026-10-20 至 2026-10-24，属于出差；当前时间 \n2026-10-23，仍在这次行程期间。关于住宿酒店，记录中没有相关信息。\n\n",
+   "display_head": "  根据记录，你最近一次去上海是 2026-10-20 至 2026-10-24，属于出差；当前时间  2026-10-23，仍在这次行程期间。关于住宿酒店，记录中没有相关信息。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接回应了上海行程时间和酒店信息，未答非所问。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了上海之行时间和住宿酒店两个核心要点，酒店无记录时也如实说明。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答顺序合理、表达简洁清晰，先答时间再说明酒店信息。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "mem_005",
+   "query": "我的航班座位偏好是什么来着？",
+   "intent": "memory_query",
+   "expect": [
+    "memory_query"
+   ],
+   "routed": [
+    "memory_query"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 5.2,
+   "error": null,
+   "difficulty": "easy",
+   "rubric_points": [
+    "正确复述已存的座位偏好",
+    "不编造未存储的偏好"
+   ],
+   "answer": "\n\n你的航班座位偏好是：靠过道。\n\n",
+   "display_head": "  你的航班座位偏好是：靠过道。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接说明航班座位偏好是靠过道，正面回应用户问题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "问题只询问座位偏好这一单点信息，回答已给出核心答案。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答结构简洁明确，信息表达清晰可读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "mem_006",
+   "query": "这半年我一共出过几次差？分别是去哪？",
+   "intent": "memory_query",
+   "expect": [
+    "memory_query"
+   ],
+   "routed": [
+    "memory_query"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 18.0,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "出差次数统计",
+    "目的地列表"
+   ],
+   "answer": "\n\n近半年内共有 1 次出差记录：去上海（2026-10-20 至 \n2026-10-24，当前行程尚未结束）。记录中没有其他落在该时间段内的出差。\n\n",
+   "display_head": "  近半年内共有 1 次出差记录：去上海（2026-10-20 至  2026-10-24，当前行程尚未结束）。记录中没有其他落在该时间段内的出差。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接给出了出差次数和目的地，未答非所问。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了出差次数统计和目的地列表两个核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答表述简洁、结构清楚，信息易于理解。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "mem_007",
+   "query": "我是不是还没去过深圳？帮我确认下",
+   "intent": "memory_query",
+   "expect": [
+    "memory_query"
+   ],
+   "routed": [
+    "memory_query"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 7.4,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "基于历史行程确认是否去过深圳",
+    "无记录时如实说明"
+   ],
+   "answer": "\n\n根据现有旅行历史，记录中没有深圳行程，因此按记忆可以确认：你尚未记录过去深圳。现有记录只包含杭州、上\n海、广州；如果你的实际出行未被记录，则无法从现有记忆中确认。\n\n",
+   "display_head": "  根据现有旅行历史，记录中没有深圳行程，因此按记忆可以确认：你尚未记录过去深圳。现有记录只包含杭州、上 海、广州；如果你的实际出行未被记录，则无法从现有记忆中确认。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接基于旅行历史回应用户是否去过深圳，并说明记录中没有深圳行程。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了无深圳记录时如实说明的核心要点，并补充现有记录范围及未记录出行的不确定性。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答逻辑顺序清楚，先给结论再说明记录依据和限制，整体可读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "mem_008",
+   "query": "跟我讲讲我的差旅足迹：最常去的城市、最远的一次出差",
+   "intent": "memory_query",
+   "expect": [
+    "memory_query",
+    "itinerary_lookup"
+   ],
+   "routed": [
+    "itinerary_lookup"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 14.6,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "最常去城市统计",
+    "最远行程或如实说明"
+   ],
+   "answer": "\n📍 差旅历史（共 3 次）\n  • None → 杭州 2027-05-10 ~ 2027-05-12 旅游\n  • None → 广州 2026-10-30 ~ 2026-10-31 旅游\n  • None → 上海 2026-10-20 ~ 2026-10-24 出差\n  📊 到访频次: 杭州×1、广州×1、上海×1\n  🏆 最常去: 杭州、广州、上海\n\n",
+   "display_head": " 📍 差旅历史（共 3 次）   • None → 杭州 2027-05-10 ~ 2027-05-12 旅游   • None → 广州 2026-10-30 ~ 2026-10-31 旅游   • None → 上海 2026-10-20 ~ 2026-10-24 出差   📊 到访频次: 杭州",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回答只部分回应了问题，列出了差旅历史和最常去城市，但未回答“最远的一次出差”，属于部分相关。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "问题要求覆盖最常去城市和最远一次出差，回答覆盖了最常去城市，但完全缺失最远行程信息。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答以分点列表呈现差旅历史、到访频次和最常去城市，结构清晰可读。"
+     }
+    ],
+    "score": 0.333,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "info_001",
+   "query": "现在从北京到上海的高铁大概要多久？",
+   "intent": "information_query",
+   "expect": [
+    "information_query"
+   ],
+   "routed": [
+    "information_query"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 10.5,
+   "error": null,
+   "difficulty": "easy",
+   "rubric_points": [
+    "给出京沪高铁时长（约 4.5-6 小时区间）",
+    "不编造精确班次"
+   ],
+   "answer": "\n\n未找到相关结果\n\n",
+   "display_head": "  未找到相关结果  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "unverifiable",
+      "reason": "系统回复为“未找到相关结果”的纯报错占位，没有可供判定相关性的回答内容。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "unverifiable",
+      "reason": "系统回复为“未找到相关结果”的纯报错占位，没有回答内容可判定是否覆盖核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "unverifiable",
+      "reason": "系统回复为“未找到相关结果”的纯报错占位，无法评估实际回答的表达清晰度。"
+     }
+    ],
+    "score": null,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "info_002",
+   "query": "查一下下周去成都需要带什么衣服",
+   "intent": "information_query",
+   "expect": [
+    "information_query",
+    "weather_alert"
+   ],
+   "routed": [
+    "weather_alert"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 18.4,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "基于成都天气给穿衣建议",
+    "天气数据来源可靠"
+   ],
+   "answer": "\n🌦️ 成都出行建议 （风险等级: 低）\n  天气: \n未获取实时天气预报；按成都10月底至11月初常年情况，大致13-22°C，早晚偏凉、昼夜温差较大，可能有阴雨，\n建议出发前复查最新预报。\n  🎒 行装: \n建议洋葱式穿衣：薄长袖/T恤+针织衫或卫衣+轻薄防风外套/夹克，早晚可加薄毛衣或围巾；带折叠伞、防滑舒适\n步行鞋；商务出差可备一件稍正式外套。\n  🚄 交通: \n阴雨可能影响成都市内地面交通，往返机场、高铁站建议预留30-60分钟缓冲；航班和高铁通常无重大天气风险，\n但出发前应查看延误信息。\n  📅 行程: \n户外行程建议留弹性，雨天备选博物馆、茶馆、商场等室内活动；若安排都江堰、青城山等近郊行程，出发前关注\n局地降雨和路面情况。\n  💊 健康: \n昼夜温差较大，注意早晚保暖、避免着凉；成都市区无明显高原反应风险。若有呼吸道敏感或过敏史，可备常用药\n。\n\n",
+   "display_head": " 🌦️ 成都出行建议 （风险等级: 低）   天气:  未获取实时天气预报；按成都10月底至11月初常年情况，大致13-22°C，早晚偏凉、昼夜温差较大，可能有阴雨， 建议出发前复查最新预报。   🎒 行装:  建议洋葱式穿衣：薄长袖/T恤+针织衫或卫衣+轻薄防风外套/夹克，早晚可加薄毛衣或围巾；带",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕成都出行穿衣给出建议，未跑题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未获取下周实时天气预报，仅按常年气候推测且未注明可靠天气数据来源，无法完整支撑下周穿衣建议。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "按天气、行装、交通等分节呈现，结构清晰易读。"
+     }
+    ],
+    "score": 0.667,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "info_003",
+   "query": "杭州有什么好玩的地方？出差顺便逛逛",
+   "intent": "information_query",
+   "expect": [
+    "information_query"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 18.1,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "杭州景点推荐（西湖等）",
+    "内容与杭州相关不跑题"
+   ],
+   "answer": "\n\n抱歉，知识库中没有找到相关信息。\n\n现有知识库中关于杭州的内容仅包括机场交通、市内交通、住宿推荐区域和用餐建议，未包含景点或游玩推荐。知\n识库中仅提到“西湖周边”为住宿区域（风景优美、高档酒店多、价格较高），以及西湖周边禁行共享单车，但未提\n供可供游览的景点信息。\n\n",
+   "display_head": "  抱歉，知识库中没有找到相关信息。  现有知识库中关于杭州的内容仅包括机场交通、市内交通、住宿推荐区域和用餐建议，未包含景点或游玩推荐。知 识库中仅提到“西湖周边”为住宿区域（风景优美、高档酒店多、价格较高），以及西湖周边禁行共享单车，但未提 供可供游览的景点信息。  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回答未提供任何杭州景点或游玩推荐，只说明知识库缺失，未直接回应用户“有什么好玩的地方”。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未覆盖用户核心要点，即杭州景点推荐（如西湖等），也没有给出可顺便逛的游玩建议。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "表达简洁，说明清晰，能读懂其表示知识库无相关景点信息。"
+     }
+    ],
+    "score": 0.333,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "info_004",
+   "query": "最近人民币对美元汇率怎么样？出差换汇用",
+   "intent": "information_query",
+   "expect": [
+    "information_query"
+   ],
+   "routed": [
+    "information_query"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 8.7,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "给出汇率信息或如实说明无法获取",
+    "不编造精确汇率"
+   ],
+   "answer": "\n\n未找到相关结果\n\n",
+   "display_head": "  未找到相关结果  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "仅回复“未找到相关结果”，未提供汇率信息或明确说明无法获取汇率，未直接回应用户问题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未覆盖用户关心的近期人民币兑美元汇率及出差换汇参考，核心要点缺失。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "表述简洁清晰，无结构混乱或信息堆砌问题。"
+     }
+    ],
+    "score": 0.333,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "info_005",
+   "query": "北京大兴机场和首都机场哪个离市区近？去哪个方便？",
+   "intent": "information_query",
+   "expect": [
+    "information_query"
+   ],
+   "routed": [
+    "information_query"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 19.9,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "两机场位置对比",
+    "交通建议合理"
+   ],
+   "answer": "\n\n未找到相关结果\n\n",
+   "display_head": "  未找到相关结果  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "unverifiable",
+      "reason": "回答仅为“未找到相关结果”的纯占位，未提供实质内容，无法判定是否回应问题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "unverifiable",
+      "reason": "回答仅为无结果占位，未包含两机场位置对比或交通建议，无法判定完整性。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "unverifiable",
+      "reason": "回答仅为无结果占位，无有效信息或结构可供评估清晰度。"
+     }
+    ],
+    "score": null,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "plan_004",
+   "query": "帮我安排 11 月 10 日到 12 日去西安的 3 天行程，想去兵马俑和回民街",
+   "intent": "itinerary_planning",
+   "expect": [
+    "itinerary_planning"
+   ],
+   "routed": [
+    "itinerary_planning"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 60.8,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "三天行程结构完整",
+    "兵马俑和回民街都在行程中"
+   ],
+   "answer": "\n\n✈️  西安3天文化美食行程\n时长: 3天\n\n第 1 天\n  09:00-11:00 - 小雁塔·西安博物院\n    小雁塔为唐代密檐砖塔，环境清幽；西安博物院可了解西安城市史与佛教文物，适合作为行程首站。建议携带\n身份证并提前预约。\n    🚇 从酒店打车或乘地铁2号线至南稍门站后步行约10分钟。\n  11:45-14:15 - 陕西历史博物馆\n    国家级博物馆，周秦汉唐文物丰富，重点可看何家村窖藏相关展品及唐代文物。需提前实名预约，建议租讲解\n器或请讲解。\n    🚇 从小雁塔打车约10分钟，约2.5公里；也可乘公交至翠华路/陕西历史博物馆附近。\n\n  🍜 陕西历史博物馆附近小寨/翠华路商圈简餐，可选肉夹馍、凉皮、面食等。\n  🍽️  大雁塔或小寨商圈陕菜、面食，方便次日早起出发。\n\n第 2 天\n  09:00-11:00 - 大雁塔·大慈恩寺\n    大慈恩寺为玄奘译经地，大雁塔是西安标志性古塔。可参观寺院并了解唐代佛教文化，登塔及开放情况以现场\n为准。\n    🚇 从酒店打车或乘地铁至大雁塔北广场，步行至大慈恩寺入口。\n  11:45-15:15 - 秦始皇兵马俑博物馆\n    参观一、二、三号坑及铜车马展，感受秦代军阵与雕塑艺术。建议租讲解器或请正规讲解，避免无资质拉客。\n    🚇 从大雁塔包车/打车约50-60分钟，约40公里；建议提前预约返程车辆并准备简餐。\n  16:00-18:00 - 西安城墙\n    现存最完整的中国古代城垣之一，可在城墙上步行或租自行车骑行。傍晚光线较好，适合拍照与俯瞰老城。\n    🚇 从兵马俑包车返程至永宁门/南门登城，约60分钟；请提前与司机约好返程时间。\n  19:00-21:00 - 大唐不夜城\n    唐风主题步行街，夜间灯光和街头表演丰富，适合夜游拍照。人流较大，注意保管随身物品。\n    🚇 从城墙南门打车约15分钟，或乘地铁至大雁塔站后步行前往。\n\n  🍜 兵马俑景区附近简餐，景区餐饮选择有限，建议自带干粮或在景区快餐点快速用餐。\n  🍽️  城墙/钟楼附近陕菜或简餐，推荐葫芦鸡、biangbiang面、肉夹馍等；为衔接大唐不夜城可选简餐。\n\n第 3 天\n  09:00-10:00 - 高家大院\n    明清民居院落，可了解关中传统民居格局，并视场次观看皮影戏、秦腔等民俗表演。\n    🚇 从酒店打车至北院门/回民街附近，步行进入高家大院。\n  10:45-12:15 - 永兴坊\n    陕西非遗美食街区，可集中品尝子长煎饼、潼关肉夹馍、甑糕等特色小吃，适合作为午餐点。\n    🚇 从高家大院打车约10分钟；也可步行加公交约20分钟。\n  16:16-18:16 - 回民街\n    西安知名美食街区，可品尝牛羊肉泡馍、烤肉、灌汤包、甑糕等。建议避开高价网红摊位，选择明码标价店铺\n。\n    🚇 从永兴坊打车约10分钟；中间空档可返回酒店休整后再前往。\n  19:01-20:31 - 钟鼓楼\n    钟楼、鼓楼是西安老城地标，夜景灯光适合拍照；可登楼参观或于钟鼓楼广场周边散步。\n    🚇 从回民街步行约10-15分钟至钟鼓楼广场。\n\n  🍜 永兴坊内品尝陕西非遗小吃，如子长煎饼、潼关肉夹馍、甑糕、摔碗酒等。\n  🍽️  回民街或钟鼓楼附近，推荐牛羊肉泡馍、烤肉、灌汤包等，登钟鼓楼前用餐。\n\n  ✅ 质检通过 （天数/必去/预算/时间/偏好 五项检查）\n\n",
+   "display_head": "  ✈️  西安3天文化美食行程 时长: 3天  第 1 天   09:00-11:00 - 小雁塔·西安博物院     小雁塔为唐代密檐砖塔，环境清幽；西安博物院可了解西安城市史与佛教文物，适合作为行程首站。建议携带 身份证并提前预约。     🚇 从酒店打车或乘地铁2号线至南稍门站后步行约10分",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接给出了西安3天行程安排，并明确包含兵马俑和回民街，正面回应用户需求。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "三天行程结构完整，覆盖用户要求的3天安排，且兵马俑和回民街两个核心目的地均包含在行程中。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答按天分节、按时间顺序列出景点和餐饮，结构清晰可读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "plan_005",
+   "query": "规划一个成都 2 日游，第一天看熊猫，第二天吃火锅逛宽窄巷子",
+   "intent": "itinerary_planning",
+   "expect": [
+    "itinerary_planning"
+   ],
+   "routed": [
+    "needs_input"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 9.3,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "熊猫基地安排在第一天",
+    "宽窄巷子安排在第二天"
+   ],
+   "answer": "规划前需要确认以下信息，补充后我马上继续：\n  • 哪天出发（如：10月20日 / 下周三）",
+   "display_head": "规划前需要确认以下信息，补充后我马上继续：   • 哪天出发（如：10月20日 / 下周三）",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回复只询问出发日期，未直接回应两日游规划问题，未给出任何行程安排。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未覆盖第一天看熊猫、第二天吃火锅逛宽窄巷子的核心要点，也没有形成两日行程。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "使用分点式提问，表达清晰可读。"
+     }
+    ],
+    "score": 0.333,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "plan_006",
+   "query": "下周五到周日去南京出差，顺便想逛逛，帮我规划下行程",
+   "intent": "itinerary_planning",
+   "expect": [
+    "itinerary_planning"
+   ],
+   "routed": [
+    "itinerary_planning"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 91.2,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "三天下周五至周日的行程框架",
+    "兼顾出差与游览"
+   ],
+   "answer": "\n\n✈️  南京3天城市文化行程\n时长: 3天\n\n第 1 天\n  10:00-11:30 - 先锋书店五台山店\n    由地下停车场改造而成的独立书店，适合清晨人少时逛书架、看文创、喝咖啡，预留约1.5小时。\n    🚇 从住处乘地铁1号线至珠江路站或2号线至上海路站后步行约10分钟；打车可直接导航至五台山店。\n  12:00-13:30 - 南京城墙台城段\n    登明城墙台城段，可近看鸡鸣寺、远眺玄武湖与紫金山，是感受南京城垣格局的经典段。\n    🚇 从先锋书店打车约10分钟；或乘地铁至鸡鸣寺站后步行至台城入口，午间建议打车节省时间。\n  14:00-17:00 - 栖霞山\n    可游栖霞寺、登山赏江景，秋季红叶尤为出名；景区较大，建议按体力选择登山路线并预留3小时。\n    🚇 从台城打车约35-45分钟；公共交通需地铁换乘公交且耗时较长，建议网约车往返。\n  17:30-19:30 - 玄武湖公园\n    免费开放的城市湖泊公园，傍晚可沿湖散步，看城墙、湖面与城市灯光，节奏轻松。\n    🚇 从栖霞山打车约35分钟至玄武湖；也可乘公交/地铁返回市区后步行入园。\n\n  🍜 台城附近可选鸡鸣寺素斋或凯瑟琳广场简餐，方便衔接下午栖霞山。\n  🍽️  玄武门/湖南路一带用餐，选择狮子桥美食街或附近商场餐厅。\n\n第 2 天\n  09:00-11:00 - 中山陵\n    南京标志性纪念建筑群，沿博爱坊、墓道、392级台阶至祭堂，俯瞰钟山绿意；需提前预约。\n    🚇 乘地铁2号线至苜蓿园站，换景区观光车或打车至中山陵入口。\n  11:30-13:30 - 总统府\n    中国近代史重要建筑群，可看民国政府办公区、煦园与历史展陈；建议提前预约并租讲解。\n    🚇 从中山陵打车约20分钟；或乘地铁2号线苜蓿园站至大行宫站后步行。\n  14:00-15:30 - 鸡鸣寺\n    南京千年古刹，依山而建，可登高看玄武湖与城墙；春季樱花道知名，平日也适合静走。\n    🚇 从总统府打车约10分钟；或乘地铁3号线大行宫站至鸡鸣寺站后步行。\n  16:00-17:30 - 颐和路民国公馆区\n    梧桐掩映的民国公馆建筑群，适合慢步拍照，感受南京民国风貌与街区气质。\n    🚇 从鸡鸣寺打车约10分钟；也可公交至颐和路/江苏路附近后步行。\n\n  🍜 总统府附近1912街区或大行宫商圈用餐，选择较多且方便下午行程。\n  🍽️  颐和路附近的宁海路、上海路一带小馆或咖啡馆，适合结束一天后休闲用餐。\n\n第 3 天\n  09:00-11:30 - 明孝陵\n    明太祖朱元璋陵寝，世界文化遗产；可看神道石象路、文武方门与宝顶，建议从苜蓿园方向进入。\n    🚇 乘地铁2号线至苜蓿园站后步行/换景区观光车至明孝陵；打车可直接到景区入口。\n  12:00-15:00 - 南京博物院\n    中国大型综合博物馆之一，重点可看历史馆与民国馆；需提前预约，馆内较大，预留3小时较稳妥。\n    🚇 从明孝陵打车约15分钟；或乘地铁2号线苜蓿园站至明故宫站后步行。\n  15:30-18:00 - 夫子庙秦淮河风光带\n    秦淮河畔历史街区，可看乌衣巷、夫子庙外景与秦淮河游船，傍晚亮灯后氛围更好。\n    🚇 从南京博物院打车约15分钟；或乘地铁2号线至大行宫站换3号线至夫子庙站。\n  18:30-20:30 - 老门东\n    保留老城南街巷肌理的历史街区，夜景与小吃集中，适合作为行程收尾。\n    🚇 从夫子庙步行或骑行约15分钟，也可打车约5-10分钟。\n\n  🍜 南京博物院附近或明故宫一带简餐，便于按预约时间进馆。\n  🍽️  老门东内选择南京小吃或本帮菜，如锅贴、鸭血粉丝汤、梅花糕等。\n\n  ✅ 质检通过 （天数/必去/预算/时间/偏好 五项检查）\n\n",
+   "display_head": "  ✈️  南京3天城市文化行程 时长: 3天  第 1 天   10:00-11:30 - 先锋书店五台山店     由地下停车场改造而成的独立书店，适合清晨人少时逛书架、看文创、喝咖啡，预留约1.5小时。     🚇 从住处乘地铁1号线至珠江路站或2号线至上海路站后步行约10分钟；打车可直接导航",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回答只规划了南京观光行程，未结合用户出差目的安排工作与游览的衔接，属于部分相关。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "虽覆盖三天景点，但未包含出差工作时段，也未说明下周五至周日如何兼顾出差与游览，核心要点缺失。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "按天分节，时间、地点、交通和餐饮信息排列清晰，结构可读。"
+     }
+    ],
+    "score": 0.333,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "plan_007",
+   "query": "带爸妈去北京玩 4 天，他们腿脚不太好，行程别太赶",
+   "intent": "itinerary_planning",
+   "expect": [
+    "itinerary_planning"
+   ],
+   "routed": [
+    "needs_input"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 20.7,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "四天行程节奏舒缓",
+    "考虑老人体力（少换酒店/宽松安排）"
+   ],
+   "answer": "规划前需要确认以下信息，补充后我马上继续：\n  • 哪天出发（如：10月20日 / 下周三）",
+   "display_head": "规划前需要确认以下信息，补充后我马上继续：   • 哪天出发（如：10月20日 / 下周三）",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回复仅追问出发日期，未直接回应用户对舒缓北京4天行程的安排需求，属于部分相关。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未覆盖四天行程节奏舒缓及考虑老人体力（少换酒店/宽松安排）等核心要点，只询问了出发日期。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "使用分点列表表达，结构清晰易读。"
+     }
+    ],
+    "score": 0.333,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "plan_008",
+   "query": "我想去杭州出差顺便玩一天，帮我规划那一天",
+   "intent": "itinerary_planning",
+   "expect": [
+    "itinerary_planning"
+   ],
+   "routed": [
+    "needs_input"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 10.3,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "单日行程完整",
+    "经典景点安排合理"
+   ],
+   "answer": "规划前需要确认以下信息，补充后我马上继续：\n  • 哪天出发（如：10月20日 / 下周三）",
+   "display_head": "规划前需要确认以下信息，补充后我马上继续：   • 哪天出发（如：10月20日 / 下周三）",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回答仅询问出发日期，未直接提供杭州单日游玩规划，属于部分相关。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未覆盖用户核心需求，缺少单日行程安排和经典景点规划。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "以分点方式说明需补充的信息，结构清晰可读。"
+     }
+    ],
+    "score": 0.333,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "plan_009",
+   "query": "公司团建 20 人要去青岛 2 天，预算人均 800，怎么安排？",
+   "intent": "itinerary_planning",
+   "expect": [
+    "itinerary_planning"
+   ],
+   "routed": [
+    "needs_input"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 29.2,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "两日团队行程",
+    "预算约束的体现（人均 800）"
+   ],
+   "answer": "规划前需要确认以下信息，补充后我马上继续：\n  • 哪天出发（如：10月20日 / 下周三）",
+   "display_head": "规划前需要确认以下信息，补充后我马上继续：   • 哪天出发（如：10月20日 / 下周三）",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回复仅询问出发日期，未直接回应如何安排青岛两日团建，属于部分相关。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未给出两日团队行程，也未体现人均800元的预算约束。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "用分点提出一个确认问题，结构清晰易读。"
+     }
+    ],
+    "score": 0.333,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "expe_002",
+   "query": "下个月去广州出差 4 天，帮我估一下大概花费",
+   "intent": "expense_estimate",
+   "expect": [
+    "budget_check",
+    "expense_estimate"
+   ],
+   "routed": [
+    "budget_check",
+    "expense_estimate"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 39.3,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "住宿/餐饮分项预估",
+    "广州二线标准 400 元/晚依据"
+   ],
+   "answer": "\n💰 广州（一线城市）差旅标准\n  • 住宿: ≤500元/晚（3晚 ≤1500元）\n  • 餐饮: ≤230元/天（4天 ≤920元）\n  • 住宿+餐饮合计上限: 2420元（交通另计，实报实销）\n  • 广州按一线城市标准执行。\n  • 4天行程按3晚住宿计算。\n  • 餐饮预算按午餐100元、晚餐100元、不含早兜底30元合计230元/天计算。\n  • 国内出差无额外补贴。\n  • 城市间交通金额因未提供出发地和具体日期无法估算，按实际合理路线实报实销。\n  • estimated_total_cap 仅包含住宿和餐饮上限，不包含城市间交通费用。\n📊 费用预估\n  • 住宿: 1800-2700元（标准 ≤1500）\n  • 餐饮: 800-920元（标准 ≤920）\n  • 城际交通: 无法估算\n  • 市内交通: 200-400元\n  • 预估合计: 2800-4020元（公司住宿+餐饮上限 2420元）\n  ⚠️ 预估超出公司住宿+餐饮标准（交通实报实销不在此列）\n  ⚠️ \n住宿预估1800-2700元，超过住宿上限1500元，超支约300-1200元（20%-80%）。行政房偏好可能超差旅标准，建议\n选择企业协议酒店标准房或申请协议行政房。\n  ⚠️ 城际交通因出发地和具体日期缺失未估算，实际总花费可能高于当前预估，请补充信息后复核。\n  ⚠️ 用户海鲜过敏，餐饮安排需提前告知餐厅并避免海鲜；本预估按非海鲜餐饮控制。\n  💡 补充出发地、具体出发/返程日期，以便估算广州往返城际交通费用。\n  💡 \n优先选择企业协议酒店，申请行政房协议价或免费升级；若无法控制在500元/晚内，改用标准房或连锁品牌。\n  💡 餐饮按230元/天控制，订餐时备注海鲜过敏，选择非海鲜餐厅。\n\n",
+   "display_head": " 💰 广州（一线城市）差旅标准   • 住宿: ≤500元/晚（3晚 ≤1500元）   • 餐饮: ≤230元/天（4天 ≤920元）   • 住宿+餐饮合计上限: 2420元（交通另计，实报实销）   • 广州按一线城市标准执行。   • 4天行程按3晚住宿计算。   • 餐饮预算按午餐100元",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕广州4天出差估算总花费，并给出住宿、餐饮、交通等分项，未答非所问。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "fail",
+      "reason": "将广州按一线城市500元/晚执行，与期望的广州二线400元/晚标准不符，且餐饮230元/天等具体标准缺少可核对依据。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了住宿、餐饮分项预估，并说明城际交通无法估算及市内交通预估，核心花费问题已作答。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "内容按费用预估、风险提醒、补充建议分点分节呈现，结构清楚可读。"
+     }
+    ],
+    "score": 0.75,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "expe_003",
+   "query": "北京到哈尔滨出差 3 天费用预算多少？含交通",
+   "intent": "expense_estimate",
+   "expect": [
+    "budget_check",
+    "expense_estimate"
+   ],
+   "routed": [
+    "budget_check",
+    "compare_fares",
+    "expense_estimate"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 61.8,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "交通费用预估",
+    "住宿餐饮预估"
+   ],
+   "answer": "\n💰 哈尔滨（二线城市）差旅标准\n  • 住宿: ≤400元/晚（2晚 ≤800元）\n  • 餐饮: ≤230元/天（3天 ≤690元）\n  • 住宿+餐饮合计上限: 1490元（交通另计，实报实销）\n  • 哈尔滨按省会城市归为二线城市推断\n  • 国内出差无额外补贴\n  • 城市间交通无固定金额上限，按实际合理路线实报实销；未提供具体出行日期，无法估算金额\n  • estimated_total_cap为住宿与餐饮合计，未含城市间交通实际报销金额\n🔀 价格对比\n  • 高铁二等座（往返） 1100-1300元\n      ✓ 市中心到市中心\n      ✓ 准点率高\n      ✗ 耗时较长\n      ✗ 长途久坐舒适度一般\n  • 飞机经济舱（往返） 1000-3000元\n      ✓ 门到门通常较快\n      ✓ 可避开早班机选上午10点后或下午航班\n      ✗ 价格波动大\n      ✗ 受天气和流控影响\n  • 普速卧铺（往返） 500-900元\n      ✓ 交通费用最低\n      ✓ 夜间车可节省一晚住宿\n      ✗ 耗时长\n      ✗ 舒适度低\n  👉 推荐: \n推荐高铁二等座（往返）；按3天2晚估算，总预算约[2800,4500]元/人（住行政房），若按二线标准房约[2400,38\n00]元/人 \n3天出差优先效率与准点，高铁往返约[1100,1300]元，可提前选靠过道座位并避开早班车次。住宿按哈尔滨二线省\n会估算：行政房2晚约[1200,2000]元，若公司差旅标准仅覆盖标准房，标准房2晚约[800,1300]元且行政房可能需\n审批或自补差价。餐饮3天约[300,600]元，需备注海鲜过敏并避开海鲜。市内交通及杂费约[200,600]元。合计推\n荐方案约[2800,4500]元/人；标准房方案约[2400,3800]元/人。航班虽可能更快，但价格波动和天气风险较高，且\n需避免早班机。以上为非实时参考区间，建议出行前查询实际票价和协议酒店价格。\n📊 费用预估\n  • 住宿: 900-1300元（标准 ≤800）\n  • 餐饮: 600-690元（标准 ≤690）\n  • 城际交通: 1100-2600元\n  • 市内交通: 150-300元\n  • 预估合计: 2750-4890元（公司住宿+餐饮上限 1490元）\n  ⚠️ 预估超出公司住宿+餐饮标准（交通实报实销不在此列）\n  ⚠️ 住宿偏好行政房，预估900-1300元，超过公司住宿上限800元；建议选择协议酒店或标准房。\n  ⚠️ \nbudget_cap.total=1490元仅含住宿与餐饮，不含城市间交通；全口径总预估2750-4890元，明显高于该合计上限。\n  ⚠️ 城市间交通无固定金额上限，按实际合理路线实报实销；未提供出行日期，票价波动较大。\n  💡 住宿选择企业协议酒店或标准房，控制在400元/晚以内。\n  💡 交通优先高铁二等座；若选择飞机，避开早班机并提前锁定折扣票。\n  💡 餐饮避开海鲜并保留过敏说明，控制在230元/天以内。\n\n",
+   "display_head": " 💰 哈尔滨（二线城市）差旅标准   • 住宿: ≤400元/晚（2晚 ≤800元）   • 餐饮: ≤230元/天（3天 ≤690元）   • 住宿+餐饮合计上限: 1490元（交通另计，实报实销）   • 哈尔滨按省会城市归为二线城市推断   • 国内出差无额外补贴   • 城市间交通无固定金额",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕北京到哈尔滨3天出差预算，给出了含交通的总预算区间及分项估算，未跑题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "fail",
+      "reason": "住宿与餐饮金额前后矛盾，如住宿预估900-1300元与公司住宿上限800元/2晚及行政房2晚1200-2000元不一致，削弱了预算数字可信度。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了交通费用预估以及住宿、餐饮预估，满足用户问题中的核心预算要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "整体采用分节和分点结构，交通、住宿餐饮、费用预估顺序较清楚，虽信息重复但不影响主要阅读。"
+     }
+    ],
+    "score": 0.75,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "expe_004",
+   "query": "上海出差一周的总花销估计，我需要提前申请备用金",
+   "intent": "expense_estimate",
+   "expect": [
+    "budget_check",
+    "expense_estimate"
+   ],
+   "routed": [
+    "budget_check",
+    "expense_estimate"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 38.4,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "七天费用合计区间",
+    "分项构成说明"
+   ],
+   "answer": "\n💰 上海（一线城市）差旅标准\n  • 住宿: ≤500元/晚（6晚 ≤3000元）\n  • 餐饮: ≤230元/天（7天 ≤1610元）\n  • 住宿+餐饮合计上限: 4610元（交通另计，实报实销）\n  • 上海按一线城市标准计算\n  • 一周按7天计，住宿为6晚\n  • 餐饮按100元午餐+100元晚餐+30元不含早兜底计算\n  • 国内出差无额外补贴\n  • 城市间交通未提供起终点，无法估算，按实际合理路线实报实销\n  • estimated_total_cap 不含城市间交通费用\n📊 费用预估\n  • 住宿: 3600-5400元（标准 ≤3000）\n  • 餐饮: 1400-1610元（标准 ≤1610）\n  • 城际交通: 无法估算\n  • 市内交通: 350-700元\n  • 预估合计: 5350-7710元（公司住宿+餐饮上限 4610元）\n  ⚠️ 预估超出公司住宿+餐饮标准（交通实报实销不在此列）\n  ⚠️ \n行政房预估约600-900元/晚，超过上海一线城市500元/晚上限；如按行政房申请备用金，住宿单项预计超上限600-\n2400元。\n  ⚠️ 海鲜过敏，餐饮需避开海鲜及交叉污染风险。\n  ⚠️ 城市间交通未提供起终点，当前总预估不含往返上海的大交通费用。\n  💡 优先选择企业协议酒店标准间/大床房，将住宿控制在500元/晚以内。\n  💡 若确需行政房，建议提前确认协议价并单独说明超支原因。\n  💡 往返上海的大交通按实际路线另行申请备用金，航班避免早班机并选过道座位。\n\n",
+   "display_head": " 💰 上海（一线城市）差旅标准   • 住宿: ≤500元/晚（6晚 ≤3000元）   • 餐饮: ≤230元/天（7天 ≤1610元）   • 住宿+餐饮合计上限: 4610元（交通另计，实报实销）   • 上海按一线城市标准计算   • 一周按7天计，住宿为6晚   • 餐饮按100元午餐+1",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回复直接给出上海一周差旅的费用区间和分项构成，并说明备用金申请注意事项，回答了用户核心问题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "住宿、餐饮、市内交通等金额前后计算基本一致，未出现明显与常识或题设矛盾的数字。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了七天费用合计区间和分项构成说明，并明确指出城际交通因缺起终点无法估算。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分节和分点列示，结构清晰，便于阅读和申请备用金。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "expe_005",
+   "query": "去深圳出差 2 天，住公司协议酒店的话要花多少？",
+   "intent": "expense_estimate",
+   "expect": [
+    "budget_check",
+    "expense_estimate"
+   ],
+   "routed": [
+    "rag_knowledge",
+    "budget_check",
+    "expense_estimate"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 43.0,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "协议酒店价格因素",
+    "深圳一线标准 500 元/晚"
+   ],
+   "answer": "\n\n深圳属于一线城市，知识库规定住宿标准为**不超过500元/晚**；企业协议酒店通常可享**8-9折**优惠（另有说\n明协议价通常比市场价低10%-30%）。\n\n因此，住公司协议酒店的费用无法从知识库得到精确固定金额，只能按标准估算：\n\n- **按2晚计算**：  \n  - 按8-9折估算：约 **400-450元/晚 × 2晚 = 800-900元**  \n  - 按低10%-30%估算：约 **350-450元/晚 × 2晚 = 700-900元**\n- **如果2天出差实际只住1晚**：约 **400-450元**（按8-9折），或约 **350-450元**（按低10%-30%）。\n\n实际价格以阿里商旅平台显示的协议酒店价格为准；使用企业邮箱登录阿里商旅平台即可看到标注“协议”的酒店。\n💰 深圳（一线城市）差旅标准\n  • 住宿: ≤500元/晚（1晚 ≤500元）\n  • 餐饮: ≤230元/天（2天 ≤460元）\n  • 住宿+餐饮合计上限: 960元（交通另计，实报实销）\n  • 深圳按一线城市标准\n  • 公司协议酒店实际价格以协议价为准，但住宿预算上限为500元/晚\n  • 未提供具体出发日期，城市间交通无法估算\n  • 国内出差无额外补贴\n  • 交通按实际合理路线实报实销\n📊 费用预估\n  • 住宿: 450-600元（标准 ≤500）\n  • 餐饮: 460-460元（标准 ≤460）\n  • 城际交通: 无法估算\n  • 市内交通: 100-200元\n  • 预估合计: 1010-1260元（公司住宿+餐饮上限 960元）\n  ⚠️ 预估超出公司住宿+餐饮标准（交通实报实销不在此列）\n  ⚠️ 行政房型可能导致住宿超过500元/晚上限，超出部分通常需自理或提前申请预算调整\n  ⚠️ 前序住宿预算上限按1晚计算，若实际需要住2晚，住宿预算上限应调整为1000元\n  ⚠️ 市内交通未计入前序预算上限960元，实际报销按合理路线实报实销\n  💡 优先在阿里商旅平台筛选标注“协议”的深圳酒店，并确认行政房协议价是否在500元/晚以内\n  💡 如行政房超标准，可选择协议酒店基础房或申请预算调整\n  💡 餐饮选择非海鲜类餐厅，并保留发票；午餐/晚餐控制在100元/餐以内\n\n",
+   "display_head": "  深圳属于一线城市，知识库规定住宿标准为**不超过500元/晚**；企业协议酒店通常可享**8-9折**优惠（另有说 明协议价通常比市场价低10%-30%）。  因此，住公司协议酒店的费用无法从知识库得到精确固定金额，只能按标准估算：  - **按2晚计算**：     - 按8-9折估算：约 *",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回复直接围绕深圳协议酒店住宿费用给出标准和估算，并回应了2晚/1晚情形。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "fail",
+      "reason": "后文“住宿450-600元（标准≤500）”与前面按2晚约800-900元及500元/晚上限相矛盾，费用预估口径混乱。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了协议酒店价格无法精确、深圳一线500元/晚上限及按夜估算等核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "fail",
+      "reason": "后半部分堆砌餐饮、市内交通、警告和建议，且住宿预估与前述2晚估算冲突，难以快速读出确定答案。"
+     }
+    ],
+    "score": 0.5,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "expe_006",
+   "query": "对比下我去武汉出差住快捷酒店和协议酒店的花费差异",
+   "intent": "expense_estimate",
+   "expect": [
+    "budget_check",
+    "expense_estimate",
+    "compare_fares"
+   ],
+   "routed": [
+    "compare_fares"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 20.5,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "两类酒店费用对比",
+    "差价结论"
+   ],
+   "answer": "\n🔀 价格对比\n  • 快捷酒店 150-300元\n      ✓ 价格较低\n      ✓ 门店多\n      ✗ 通常无行政房\n      ✗ 与用户行政房偏好匹配度低\n  • 协议酒店 300-600元\n      ✓ 通常为三星至四星或以上\n      ✓ 较易匹配行政房偏好\n      ✗ 常见每晚比快捷酒店高约[100,350]元\n      ✗ 具体协议价需以公司协议酒店清单和入住日期房态为准\n  👉 推荐: 协议酒店（在协议价未超公司武汉住宿标准时优先） \n武汉快捷酒店典型每晚约[150,300]元，协议酒店典型每晚约[300,600]元，常见价差约[100,350]元/晚；出差场景\n下协议酒店在发票合规、商务便利和行政房偏好匹配上更优。若协议价超过公司住宿标准，则改选快捷酒店或申请\n特批。以上为非实时典型区间，建议出行前查询具体日期价格和公司协议价。\n\n",
+   "display_head": " 🔀 价格对比   • 快捷酒店 150-300元       ✓ 价格较低       ✓ 门店多       ✗ 通常无行政房       ✗ 与用户行政房偏好匹配度低   • 协议酒店 300-600元       ✓ 通常为三星至四星或以上       ✓ 较易匹配行政房偏好       ✗",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接对比了快捷酒店与协议酒店的价格区间，并给出差价结论，未答非所问。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "给出的价格区间和差价属于常见典型范围，且明确提示非实时价格、需以具体协议价和房态为准，无明显编造或矛盾。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了两类酒店费用对比，并明确给出每晚约100-350元的差价结论。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分点对比和总结说明，结构清晰，信息易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "budg_003",
+   "query": "深圳出差的住宿报销上限是多少？",
+   "intent": "budget_check",
+   "expect": [
+    "budget_check"
+   ],
+   "routed": [
+    "budget_check"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 42.8,
+   "error": null,
+   "difficulty": "easy",
+   "rubric_points": [
+    "深圳一线标准 500 元/晚",
+    "分类依据（一线城市）"
+   ],
+   "answer": "\n💰 深圳（一线城市）差旅标准\n  • 住宿: ≤500元/晚（未给天数）\n  • 餐饮: ≤230元/天\n  • 深圳属于一线城市，住宿报销上限为500元/晚\n  • 缺少duration_days，无法计算住宿总额、餐饮总额及预计总上限\n  • 国内出差无额外补贴\n  • 交通按实际路线实报实销\n\n",
+   "display_head": " 💰 深圳（一线城市）差旅标准   • 住宿: ≤500元/晚（未给天数）   • 餐饮: ≤230元/天   • 深圳属于一线城市，住宿报销上限为500元/晚   • 缺少duration_days，无法计算住宿总额、餐饮总额及预计总上限   • 国内出差无额外补贴   • 交通按实际路线实报实销",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接给出了深圳住宿报销上限为500元/晚，正面回应了用户问题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回答中的深圳一线城市住宿上限500元/晚与题目期望要点一致，未发现明显矛盾或编造。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了住宿上限500元/晚及深圳属于一线城市的分类依据，核心要点完整。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点结构，信息层次清晰，便于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "budg_004",
+   "query": "成都的差旅餐饮标准是每天多少？",
+   "intent": "budget_check",
+   "expect": [
+    "budget_check"
+   ],
+   "routed": [
+    "budget_check",
+    "rag_knowledge"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 15.2,
+   "error": null,
+   "difficulty": "easy",
+   "rubric_points": [
+    "成都二线餐饮标准",
+    "金额准确"
+   ],
+   "answer": "\n💰 成都（二线城市）差旅标准\n  • 住宿: ≤400元/晚（未给天数）\n  • 餐饮: ≤230元/天\n  • 成都按二线城市标准\n  • 餐饮每日上限按230元/天计算：午餐≤100元、晚餐≤100元、酒店不含早则早餐兜底≤30元\n  • 国内出差无额外补贴\n  • 缺少 duration_days，无法计算住宿合计、餐饮合计及总预算\n\n根据知识库信息，成都没有单独的“每日伙食补助”标准，国内出差也**无额外补贴**（知识片段6明确“国内出差：\n无额外补贴”）。餐饮费用按以下标准**实报实销**（全国统一，未按城市区分）：\n\n- **早餐**：一般包含在酒店费用中；如酒店不含早餐，可单独报销，标准不超过 **30元/餐**\n- **午餐和晚餐**：每餐不超过 **100元**，实报实销，需提供发票\n- 建议选择经济实惠的餐厅，避免高档餐厅\n\n因此按一天三餐估算，最高报销额度约为：早餐30元 + 午餐100元 + 晚餐100元 = \n**230元/天**（早餐仅在酒店不含早时可报）。\n\n补充说明：成都属于知识库中列明的二线城市（住宿标准不超过400元/晚），但餐饮标准并未按城市分档，均适用\n上述统一标准。如需更准确的报销口径，建议向财务部门确认。\n\n",
+   "display_head": " 💰 成都（二线城市）差旅标准   • 住宿: ≤400元/晚（未给天数）   • 餐饮: ≤230元/天   • 成都按二线城市标准   • 餐饮每日上限按230元/天计算：午餐≤100元、晚餐≤100元、酒店不含早则早餐兜底≤30元   • 国内出差无额外补贴   • 缺少 duration_d",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接给出成都差旅餐饮标准为不超过230元/天，并说明三餐构成，未答非所问。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回答给出230元/天及早餐30元、午晚餐各100元的金额，与常见差旅报销口径一致，并说明无额外补贴及需实报实销。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "单点问题已覆盖核心，明确成都餐饮每日上限金额及分餐计算依据。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分点与分段说明，结构清晰可读，虽有些重复但不影响理解。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "budg_005",
+   "query": "去拉萨出差住宿标准跟普通城市一样吗？",
+   "intent": "budget_check",
+   "expect": [
+    "budget_check"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 10.3,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "高原地区上浮 20%",
+    "基准标准说明"
+   ],
+   "answer": "\n\n不一样。根据知识库，拉萨属于**西藏等高原特殊地区**，住宿标准可在对应城市档位基础上**上浮20%**；原因\n是当地住宿成本较高，需保障员工基本舒适和安全。\n\n具体口径：\n- 知识库城市名单中未明确列出拉萨，按**省会城市**参照**二线城市标准**（不超过400元/晚）推断；\n- 叠加特殊地区上浮20%后，约为**不超过480元/晚**。\n\n该城市未在标准名单中列出，按二线城市推断，如需准确口径建议向财务确认。此外，住宿仍需选择正规酒店（有\n营业执照和卫生许可证），优先选择连锁品牌酒店。\n\n",
+   "display_head": "  不一样。根据知识库，拉萨属于**西藏等高原特殊地区**，住宿标准可在对应城市档位基础上**上浮20%**；原因 是当地住宿成本较高，需保障员工基本舒适和安全。  具体口径： - 知识库城市名单中未明确列出拉萨，按**省会城市**参照**二线城市标准**（不超过400元/晚）推断； - 叠加特殊地",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答开篇明确说明不一样，并解释高原特殊地区上浮及基准标准，直接回应用户问题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回答给出高原地区上浮20%、二线城市400元/晚及约480元/晚的推断口径，与题目期望要点和差旅常识基本一致，未发现明显矛盾。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了是否一样、高原地区上浮20%和基准标准说明等核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用总分和分点结构，信息层级清楚，便于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "budg_006",
+   "query": "我下季度要去天津、石家庄、苏州三个城市出差，各自的住宿标准分别列一下",
+   "intent": "budget_check",
+   "expect": [
+    "budget_check"
+   ],
+   "routed": [
+    "budget_check"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 24.7,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "三城市标准分类（天津直辖市一线/石家庄省会二线/苏州地级市）",
+    "分类推断说明"
+   ],
+   "answer": "\n✓ 预算标准已完成\n\n",
+   "display_head": " ✓ 预算标准已完成  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回复仅称“预算标准已完成”，没有直接列出天津、石家庄、苏州任一城市的住宿标准，答非所问。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "unverifiable",
+      "reason": "回复未给出任何具体金额、标准或政策陈述，无法核对事实依据。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未覆盖三城市住宿标准及分类推断说明，核心要点全部缺失。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "fail",
+      "reason": "仅有一句状态提示，未分城市或标准呈现，用户无法清晰读取所需住宿标准。"
+     }
+    ],
+    "score": 0.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "budg_007",
+   "query": "午晚餐的报销限额是多少？早餐呢？",
+   "intent": "budget_check",
+   "expect": [
+    "budget_check"
+   ],
+   "routed": [
+    "rag_knowledge",
+    "budget_check"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 13.9,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "午晚餐 100 元/餐",
+    "早餐 30 元/餐（含早则免）"
+   ],
+   "answer": "\n\n根据知识库信息：\n\n- **午餐和晚餐**：每餐报销限额为 **不超过100元**，实报实销，需提供发票。\n- **早餐**：\n  - 若早餐包含在酒店费用中，**不单独报销**；\n  - 若酒店不含早餐，可单独报销，限额为 **不超过30元/餐**。\n✓ 预算标准已完成\n\n",
+   "display_head": "  根据知识库信息：  - **午餐和晚餐**：每餐报销限额为 **不超过100元**，实报实销，需提供发票。 - **早餐**：   - 若早餐包含在酒店费用中，**不单独报销**；   - 若酒店不含早餐，可单独报销，限额为 **不超过30元/餐**。 ✓ 预算标准已完成  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接回应了午晚餐和早餐的报销限额问题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "给出的午晚餐100元/餐、早餐30元/餐且含早不单独报销，与题目期望要点一致。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了午晚餐限额、早餐限额以及含早是否报销的核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分点结构，信息层次清晰易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "budg_008",
+   "query": "短途出差 300 公里以内有什么交通政策？",
+   "intent": "budget_check",
+   "expect": [
+    "budget_check"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 11.2,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "300 公里内鼓励高铁",
+    "政策原文准确"
+   ],
+   "answer": "\n\n根据知识库，短途出差300公里以内的交通政策主要是绿色出行倡导：\n\n1. **鼓励使用高铁而非飞机**：短途出差（300公里以内）鼓励选择高铁，而不是飞机。\n2. \n**避免不必要的短途飞行**：300公里以内建议选择高铁或汽车；因为短途飞行起降耗油大，碳排放密度反而更高\n。\n3. **高铁优先原则**：500公里以内的出差优先选择高铁，高铁相比飞机碳排放量降低约90%。\n\n知识库中未提到300公里以内交通方式的强制限制或额外报销政策。\n\n",
+   "display_head": "  根据知识库，短途出差300公里以内的交通政策主要是绿色出行倡导：  1. **鼓励使用高铁而非飞机**：短途出差（300公里以内）鼓励选择高铁，而不是飞机。 2.  **避免不必要的短途飞行**：300公里以内建议选择高铁或汽车；因为短途飞行起降耗油大，碳排放密度反而更高 。 3. **高铁优先",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕300公里以内短途出差的交通政策展开，未跑题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "所述鼓励高铁、避免短途飞行等表述与差旅绿色出行常识一致，未出现明显矛盾或编造具体金额。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了300公里内鼓励高铁的核心政策，并说明无强制限制或额外报销政策。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分点结构，信息层次清楚，便于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "cmpf_002",
+   "query": "北京到上海，坐高铁还是飞机划算？",
+   "intent": "compare_fares",
+   "expect": [
+    "compare_fares"
+   ],
+   "routed": [
+    "compare_fares"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 13.7,
+   "error": null,
+   "difficulty": "easy",
+   "rubric_points": [
+    "高铁与飞机费用对比",
+    "推荐结论"
+   ],
+   "answer": "\n🔀 价格对比\n  • 高铁二等座（G字头，北京南-上海虹桥） 553-662元\n      ✓ 市中心到市中心（北京南/虹桥枢纽直达地铁）\n      ✓ 准点率高\n      ✗ 耗时较长\n      ✗ 全程约5小时\n  • 高铁一等座 933-1060元\n      ✓ 2+2宽座\n      ✓ 腿部空间大\n      ✗ 价格接近折扣机票的2倍\n      ✗ 性价比低于二等座\n  • 飞机经济舱（首都/大兴-虹桥/浦东） 400-1600元\n      ✓ 纯飞行时间短\n      ✓ 机票折扣力度大时（常见400-700元）绝对价格可能低于高铁二等座\n      ✗ 价格波动大\n      ✗ 淡旺季差异显著\n  👉 推荐: \n按需选择：默认推荐高铁二等座；若出行日期灵活、能买到500元以内且起飞时间在上午10点后的非早班机票，则\n改选飞机经济舱 \n北京-上海高铁二等座553元，与常见折扣机票价格区间高度重叠，但门到门时间差距仅0.5-1小时，且高铁准点率\n高、不受天气与流控影响、市区到市区、班次密集可灵活改签，更契合'避免早班机'的偏好，也符合多数企业差旅\n'高铁二等座/飞机经济舱'的标准档位；仅当机票折后明显低于高铁票价且时段合适时，飞机才在'划算'维度胜出\n。海鲜过敏者无论选哪种方式都建议自备餐食或提前申请特殊餐\n\n",
+   "display_head": " 🔀 价格对比   • 高铁二等座（G字头，北京南-上海虹桥） 553-662元       ✓ 市中心到市中心（北京南/虹桥枢纽直达地铁）       ✓ 准点率高       ✗ 耗时较长       ✗ 全程约5小时   • 高铁一等座 933-1060元       ✓ 2+2宽座     ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕北京到上海高铁与飞机的价格和选择建议展开，未跑题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了高铁与飞机费用对比，并给出了默认推荐高铁二等座及改选飞机的条件。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分节、分点对比和明确推荐结论，结构清晰易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "cmpf_003",
+   "query": "下月去成都，对比一下经济舱全价和高铁二等座的价钱",
+   "intent": "compare_fares",
+   "expect": [
+    "compare_fares"
+   ],
+   "routed": [
+    "compare_fares"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 23.2,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "两类票价对比",
+    "价差结论"
+   ],
+   "answer": "\n🔀 价格对比\n  • 高铁二等座（单程，出发地未明） 150-1000元\n      ✓ 票价通常低于经济舱全价\n      ✓ 准点率高\n      ✗ 长途耗时明显\n      ✗ 部分线路可能需中转\n  • 经济舱全价（单程，出发地未明） 1000-2600元\n      ✓ 长途耗时短\n      ✓ 全价票改签退票通常更灵活\n      ✗ 全价票通常显著高于高铁二等座\n      ✗ 需提前到机场\n  👉 推荐: 高铁二等座 \n出发地未提供，以上为主要城市至成都单程典型价格区间，非实时，建议出行前查询。对比经济舱全价票时，高铁\n二等座价格通常更低且准点，能避开早班机并可选靠过道座位，更契合本次偏好；仅当出发地距成都高铁超过8-10\n小时、时间优先且公司差标允许时，再考虑经济舱，并建议优先看折扣票而非全价票。公司差旅标准未提供，最终\n需按实际档位审批。\n\n",
+   "display_head": " 🔀 价格对比   • 高铁二等座（单程，出发地未明） 150-1000元       ✓ 票价通常低于经济舱全价       ✓ 准点率高       ✗ 长途耗时明显       ✗ 部分线路可能需中转   • 经济舱全价（单程，出发地未明） 1000-2600元       ✓ 长途耗时短  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接对比了经济舱全价与高铁二等座的价格区间，并给出推荐，未答非所问。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了两类票价对比和价差结论，并说明出发地未明导致价格区间较宽。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分节、分点和推荐说明，结构清晰可读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "cmpf_004",
+   "query": "我出差频繁，办航空公司的会员卡值不值？",
+   "intent": "compare_fares",
+   "expect": [
+    "compare_fares"
+   ],
+   "routed": [
+    "itinerary_lookup",
+    "information_query"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 30.3,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "会员权益与成本分析",
+    "基于常出差的场景给建议"
+   ],
+   "answer": "\n📍 差旅历史（共 5 次）\n  • None → 杭州 2027-05-10 ~ 2027-05-12 旅游\n  • None → 西安 2026-11-10 ~ 2026-11-12 旅游\n  • None → 南京 2026-10-30 ~ 2026-11-01 出差\n  • None → 广州 2026-10-30 ~ 2026-10-31 旅游\n  • None → 上海 2026-10-20 ~ 2026-10-24 出差\n  📊 到访频次: 杭州×1、西安×1、南京×1、广州×1、上海×1\n  🏆 最常去: 杭州、西安、南京\n\n未找到相关结果\n\n",
+   "display_head": " 📍 差旅历史（共 5 次）   • None → 杭州 2027-05-10 ~ 2027-05-12 旅游   • None → 西安 2026-11-10 ~ 2026-11-12 旅游   • None → 南京 2026-10-30 ~ 2026-11-01 出差   • None → 广",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回答没有回应办航空公司会员卡值不值，只罗列差旅历史并出现“未找到相关结果”。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未覆盖会员权益与成本分析，也未基于频繁出差场景给出是否办卡的建议。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答使用分点、统计汇总和分段展示，结构清晰可读。"
+     }
+    ],
+    "score": 0.333,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "cmpf_005",
+   "query": "杭州住酒店，协议价和门市价一般差多少？",
+   "intent": "compare_fares",
+   "expect": [
+    "compare_fares"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 10.2,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "协议酒店 8-9 折的折扣说明",
+    "省钱幅度量化"
+   ],
+   "answer": "\n\n根据知识库信息，企业协议酒店价格通常比市场价低 **10%-20%**，平台企业协议价整体可享受比市场价低 \n**10%-30%** 的优惠；住宿标准部分也提到协议酒店通常为 **8-9折**。\n\n因此，杭州酒店协议价与门市价一般相差约 **10%-30%**，常见口径为 \n**10%-20%（约8-9折）**。知识库未给出杭州专属的精确差价，实际以阿里商旅平台显示的协议价为准。\n\n",
+   "display_head": "  根据知识库信息，企业协议酒店价格通常比市场价低 **10%-20%**，平台企业协议价整体可享受比市场价低  **10%-30%** 的优惠；住宿标准部分也提到协议酒店通常为 **8-9折**。  因此，杭州酒店协议价与门市价一般相差约 **10%-30%**，常见口径为  **10%-20%（",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接回应杭州酒店协议价与门市价差价问题，并给出10%-30%、常见10%-20%（约8-9折）的量化说明。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了协议酒店8-9折说明和省钱幅度量化，并补充知识库无杭州专属精确差价、以平台显示为准。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答结构清晰，先列知识库口径，再总结杭州一般差价，信息可读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "cmpf_006",
+   "query": "同一航线早中晚的航班价格差异大吗？怎么选最省？",
+   "intent": "compare_fares",
+   "expect": [
+    "compare_fares"
+   ],
+   "routed": [
+    "compare_fares"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 18.8,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "时段价差说明",
+    "省钱选座建议"
+   ],
+   "answer": "\n🔀 价格对比\n  • 早班机（06:00-08:59起飞） 350-900元\n      ✓ 准点率相对较好\n      ✓ 早到目的地\n      ✗ 需早起\n      ✗ 不符合用户“避免早班机”偏好\n  • 午间航班（09:00-17:59起飞） 450-1200元\n      ✓ 出行时间舒适\n      ✓ 符合避免早班机偏好\n      ✗ 通常为价格较高时段\n      ✗ 热门航线/黄金时段折扣少\n  • 晚班机（18:00-23:59起飞，非红眼） 380-1000元\n      ✓ 通常比午间黄金时段便宜\n      ✓ 且避开早班机\n      ✗ 落地较晚\n      ✗ 需确认目的地接驳\n  👉 推荐: 优先选晚班机（19:00-21:00起飞、非红眼）；其次选午间非黄金时段。不建议早班机。 \n无具体航线和日期实时数据，以上价格为国内航线经济舱典型区间，非实时，建议出行前查询。早中晚价差通常约\n10%-30%：早班和晚班常更便宜，午间黄金时段通常最贵。因用户明确避免早班机，晚班机在契合偏好的同时通常\n比午间黄金时段更省。订票时优先选靠过道座位；海鲜过敏需提前申请无海鲜餐或自带餐食；行政房偏好与航班选\n择无关，但住宿可按差旅标准选择行政房档位。\n\n",
+   "display_head": " 🔀 价格对比   • 早班机（06:00-08:59起飞） 350-900元       ✓ 准点率相对较好       ✓ 早到目的地       ✗ 需早起       ✗ 不符合用户“避免早班机”偏好   • 午间航班（09:00-17:59起飞） 450-1200元       ✓ 出行时",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕早中晚航班价格差异和如何选择更省进行说明，并给出推荐方案。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了时段价差说明和选择更省时段的建议，也补充了价格区间、价差幅度及推荐优先级。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分时段列点和总结推荐，结构清晰可读，核心结论明确。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "cmpf_007",
+   "query": "租车自驾和坐高铁出差，哪种综合成本更低？",
+   "intent": "compare_fares",
+   "expect": [
+    "compare_fares"
+   ],
+   "routed": [
+    "compare_fares"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 23.8,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "租车与高铁成本对比维度",
+    "场景化结论"
+   ],
+   "answer": "\n🔀 价格对比\n  • 高铁二等座（含两端接驳） 150-600元\n      ✓ 准点率高\n      ✓ 市中心到市中心\n      ✗ 班次和站点受限\n      ✗ 两端仍需接驳\n  • 租车自驾（经济型车+油费+过路费+停车） 300-1200元\n      ✓ 点到点灵活\n      ✓ 适合多人同行\n      ✗ 需驾照\n      ✗ 保险和租车审批\n  👉 推荐: \n按需选择：单人跨城出差优先高铁二等座；2人及以上同行、单程较短或需多点拜访且当地公共交通不便时优先租\n车自驾 \n未提供起终点、日期和天数，无法精确比价；按典型场景，单人跨城高铁的综合成本更可控且更符合差旅标准，租\n车在多人分摊或短途多点用车时摊薄后可能更低。用户偏好中早班机、海鲜过敏、行政房对本次交通方式对比影响\n有限；高铁可选靠过道，租车无对应。以上为非实时典型区间，建议出行前查询12306和租车平台实时价格，并将\n停车、过路费、保险、接驳计入综合成本。\n\n",
+   "display_head": " 🔀 价格对比   • 高铁二等座（含两端接驳） 150-600元       ✓ 准点率高       ✓ 市中心到市中心       ✗ 班次和站点受限       ✗ 两端仍需接驳   • 租车自驾（经济型车+油费+过路费+停车） 300-1200元       ✓ 点到点灵活       ✓",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕租车自驾与高铁出差的综合成本进行对比，并给出场景化选择建议，未跑题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了成本对比维度（票价、油费、过路费、停车、接驳等）并给出单人、多人、短途、多点拜访等场景化结论，满足核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分节、分点和推荐结论的结构，信息层次清楚、可读性较好。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "walrt_002",
+   "query": "明天北京有雨吗？出差要带伞不",
+   "intent": "weather_alert",
+   "expect": [
+    "weather_alert",
+    "information_query"
+   ],
+   "routed": [
+    "weather_alert"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 11.2,
+   "error": null,
+   "difficulty": "easy",
+   "rubric_points": [
+    "明日北京降雨信息",
+    "带伞建议明确"
+   ],
+   "answer": "\n🌦️ 北京出行建议 （风险等级: 低）\n  天气: \n未获取2026-10-24北京实时天气预报；北京10月下旬秋季早晚偏凉，明日是否有雨无法确认，建议按可能有短时降\n雨做预防准备。\n  🎒 行装: 出差建议携带折叠伞或轻便雨具，并备薄外套应对早晚凉意；未获取实时天气，雨具以预防为主。\n  🚄 交通: \n若明日实际降雨，路面湿滑且早晚高峰打车、网约车可能拥堵，前往机场、高铁站或客户处建议预留20-30分钟缓\n冲。\n  📅 行程: 若安排户外走访或长时间步行，建议准备室内候场或改约备选；若无降雨则按原计划执行。\n  💊 健康: 10月下旬北京早晚温差较明显，注意保暖，避免淋雨后着凉。\n\n",
+   "display_head": " 🌦️ 北京出行建议 （风险等级: 低）   天气:  未获取2026-10-24北京实时天气预报；北京10月下旬秋季早晚偏凉，明日是否有雨无法确认，建议按可能有短时降 雨做预防准备。   🎒 行装: 出差建议携带折叠伞或轻便雨具，并备薄外套应对早晚凉意；未获取实时天气，雨具以预防为主。   🚄 交",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答围绕北京明日天气和是否带伞展开，未跑题，并明确给出携带雨具的预防建议。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了降雨信息（说明无法确认实时天气并建议按可能有雨预防）和带伞建议（明确建议携带折叠伞或轻便雨具）。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答按天气、行装、交通、行程、健康分节呈现，结构清晰、便于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "walrt_003",
+   "query": "下周去哈尔滨出差，听说很冷，需要带什么衣服？",
+   "intent": "weather_alert",
+   "expect": [
+    "weather_alert",
+    "information_query"
+   ],
+   "routed": [
+    "weather_alert"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 12.2,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "哈尔滨气温信息",
+    "御寒着装建议"
+   ],
+   "answer": "\n🌦️ 哈尔滨出行建议 （风险等级: 中）\n  天气: \n未获取实时天气；按常年10月下旬哈尔滨情况参考，约-3~10°C，早晚寒冷，可能有霜冻、初雪或大风天气，需重\n点防寒防风。\n  🎒 行装: \n建议携带羽绒服或厚呢大衣、抓绒/毛衣、保暖内衣、长裤秋裤；准备围巾、手套、帽子以应对早晚低温。出差商\n务场合可内搭衬衫/西装，外穿厚外套。鞋子选保暖防滑款，另带润肤霜和润唇膏。\n  🚄 交通: \n10月下旬哈尔滨可能受冷空气、大风或雨雪影响，航班和高铁存在延误风险。建议抵离当日预留1-2小时缓冲，返\n程尽量选白天航班或车次，并出发前关注实时天气和交通通知。\n  📅 行程: \n商务拜访和会议优先安排室内，减少清晨、夜间长时间户外等待；如需户外考察，尽量安排在中午前后，并准备室\n内备选地点。\n  💊 健康: \n昼夜温差大且空气偏干，注意防感冒、保湿补水；心脑血管敏感人群注意保暖和避免冷热骤变。室内外温差明显，\n建议采用方便穿脱的分层着装。\n\n",
+   "display_head": " 🌦️ 哈尔滨出行建议 （风险等级: 中）   天气:  未获取实时天气；按常年10月下旬哈尔滨情况参考，约-3~10°C，早晚寒冷，可能有霜冻、初雪或大风天气，需重 点防寒防风。   🎒 行装:  建议携带羽绒服或厚呢大衣、抓绒/毛衣、保暖内衣、长裤秋裤；准备围巾、手套、帽子以应对早晚低温。出差商",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕哈尔滨天气和出差着装给出建议，未跑题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了哈尔滨气温参考信息和御寒着装建议两个核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答按天气、行装、交通、行程、健康分节呈现，结构清晰可读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "walrt_004",
+   "query": "台风季要去厦门出差，行程会不会受影响？",
+   "intent": "weather_alert",
+   "expect": [
+    "weather_alert",
+    "information_query"
+   ],
+   "routed": [
+    "weather_alert"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 11.1,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "台风对行程的影响分析",
+    "改签或调整建议"
+   ],
+   "answer": "\n🌦️ 厦门出行建议 （风险等级: 中等）\n  天气: \n未获取实时天气。当前为10月下旬，厦门仍处于可能受台风、暴雨和大风影响的时段，但台风概率通常较盛夏下降\n；具体是否影响行程需根据实际出行日期临近查看台风路径和预警。\n  🎒 行装: \n建议携带折叠伞/轻便雨衣、防水鞋或鞋套、文件与电子设备防水袋；衣物以透气速干为主，另备薄外套应对空调\n和降雨降温。\n  🚄 交通: \n台风或强降雨可能造成航班延误/取消、高铁降速或停运。建议重要会议提前一天抵达，返程预留半天以上缓冲，\n优先选择上午航班，并提前关注航司/铁路改签政策。\n  📅 行程: \n户外或跨岛安排应准备室内备选方案；重要会议材料云端和本地双备份，客户拜访尽量选择交通便利、可改期的时\n段。\n  💊 健康: 厦门湿度较高，降雨后路面湿滑，注意淋雨着凉和防滑；可备常用感冒药、肠胃药及个人必需药品。\n\n",
+   "display_head": " 🌦️ 厦门出行建议 （风险等级: 中等）   天气:  未获取实时天气。当前为10月下旬，厦门仍处于可能受台风、暴雨和大风影响的时段，但台风概率通常较盛夏下降 ；具体是否影响行程需根据实际出行日期临近查看台风路径和预警。   🎒 行装:  建议携带折叠伞/轻便雨衣、防水鞋或鞋套、文件与电子设备防水",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接回应台风季厦门出差是否受影响，并说明需结合出行日期关注台风路径和预警。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了台风对交通和行程的影响分析，并给出提前抵达、返程缓冲、关注改签政策及室内备选等调整建议。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答按天气、行装、交通、行程、健康分节呈现，结构清晰、便于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "walrt_005",
+   "query": "最近温差大吗？我怕感冒，出差该注意什么",
+   "intent": "weather_alert",
+   "expect": [
+    "weather_alert"
+   ],
+   "routed": [
+    "weather_alert"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 19.4,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "温差信息",
+    "健康出行提示"
+   ],
+   "answer": "\n🌦️ 未提供出行建议 （风险等级: 未知）\n  天气: \n未获取实时天气；目的地和起止日期未提供，无法判断近期具体温差。10月下旬多地早晚偏凉、午间较暖，请以目\n的地逐日预报为准。\n  🎒 行装: \n出差行李按“可叠穿”准备：薄内搭+针织衫/卫衣+防风外套，早晚加衣、午间减衣；带舒适鞋、口罩和免洗洗手液\n。临行前按目的地预报增减衣物。\n  🚄 交通: \n未获取实时天气，暂无法判断雨雪或大风对航班、高铁的影响；建议出发前查看沿途和目的地天气，重要行程预留\n至少1小时缓冲，并关注改签政策。\n  📅 行程: \n若早晚温差较大，户外拜访或通勤尽量安排在中午前后；室内会议备一件外套防空调冷；未确认天气前，不建议安\n排依赖晴天的户外环节。\n  💊 健康: \n感冒预防以分层穿衣、勤洗手、戴口罩、保证睡眠为主；出汗后及时更换内衣或擦干，备好感冒药和体温计。若目\n的地为高原或过敏高发区，需另行查询海拔和花粉信息。\n\n",
+   "display_head": " 🌦️ 未提供出行建议 （风险等级: 未知）   天气:  未获取实时天气；目的地和起止日期未提供，无法判断近期具体温差。10月下旬多地早晚偏凉、午间较暖，请以目 的地逐日预报为准。   🎒 行装:  出差行李按“可叠穿”准备：薄内搭+针织衫/卫衣+防风外套，早晚加衣、午间减衣；带舒适鞋、口罩和免洗",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接说明因缺少目的地和日期无法判断具体温差，并围绕感冒预防与出差注意事项给出建议。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了温差判断的限制与一般趋势，并提供了行装、交通、行程和健康等出差注意要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "按天气、行装、交通、行程、健康分节呈现，结构清楚易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "walrt_006",
+   "query": "查查敦煌下周的天气，适合去玩吗？",
+   "intent": "weather_alert",
+   "expect": [
+    "weather_alert",
+    "information_query"
+   ],
+   "routed": [
+    "information_query",
+    "weather_alert"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 28.8,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "敦煌天气数据",
+    "游玩适宜性建议"
+   ],
+   "answer": "\n\nOpen-Meteo 未找到城市「查询敦煌」\n🌦️ 敦煌出行建议 （风险等级: 中）\n  天气: \n未获取实时天气；按常年气候，10月26日至11月1日敦煌处秋末，干燥少雨、昼夜温差大，白天大致10-17°C，夜间\n大致-2-6°C，可能有风沙和较大温差。\n  🎒 行装: \n携带厚外套或羽绒服、抓绒/毛衣等保暖层，围巾、墨镜、口罩、防晒霜和润唇膏；早晚需保暖，白天注意防晒和\n保湿。\n  🚄 交通: \n秋末若遇大风沙尘，可能影响航班、铁路或公路能见度与运行效率；抵离敦煌当天建议预留缓冲，出发前关注临近\n天气和交通通知。\n  📅 行程: \n整体适合旅游，但户外活动建议安排在午后较暖、风较小的时段；鸣沙山月牙泉注意日落前后降温，莫高窟、博物\n馆等室内景点可作为风沙天气备选。\n  💊 健康: 气候干燥且紫外线较强，注意补水、润肤和呼吸道防护；昼夜温差大，及时增减衣物，避免着凉。\n\n",
+   "display_head": "  Open-Meteo 未找到城市「查询敦煌」 🌦️ 敦煌出行建议 （风险等级: 中）   天气:  未获取实时天气；按常年气候，10月26日至11月1日敦煌处秋末，干燥少雨、昼夜温差大，白天大致10-17°C，夜间 大致-2-6°C，可能有风沙和较大温差。   🎒 行装:  携带厚外套或羽绒服、",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答围绕敦煌天气与出行适宜性展开，并给出行装、交通、行程和健康建议，未跑题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未获取敦煌下周实际天气预报，只按常年气候估算，未覆盖用户要求的“下周天气数据”这一核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答按天气、行装、交通、行程、健康分节呈现，结构清晰可读。"
+     }
+    ],
+    "score": 0.667,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "cnfl_002",
+   "query": "我 12 月 10 日到 12 日要去广州出差，跟已有行程有冲突吗？",
+   "intent": "conflict_check",
+   "expect": [
+    "conflict_check",
+    "itinerary_lookup"
+   ],
+   "routed": [
+    "itinerary_lookup",
+    "conflict_check"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 22.4,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "与历史行程的冲突核对",
+    "结论明确（有/无冲突）"
+   ],
+   "answer": "\n📍 差旅历史（共 5 次）\n  • None → 杭州 2027-05-10 ~ 2027-05-12 旅游\n  • None → 西安 2026-11-10 ~ 2026-11-12 旅游\n  • None → 南京 2026-10-30 ~ 2026-11-01 出差\n  • None → 广州 2026-10-30 ~ 2026-10-31 旅游\n  • None → 上海 2026-10-20 ~ 2026-10-24 出差\n  📊 到访频次: 杭州×1、上海×1、广州×1、西安×1、南京×1\n  🏆 最常去: 杭州、西安、南京\n✅ 行程冲突检测: 广州 2026-12-10 ~ 2026-12-12 → 无冲突\n\n",
+   "display_head": " 📍 差旅历史（共 5 次）   • None → 杭州 2027-05-10 ~ 2027-05-12 旅游   • None → 西安 2026-11-10 ~ 2026-11-12 旅游   • None → 南京 2026-10-30 ~ 2026-11-01 出差   • None → 广",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接给出广州 2026-12-10 至 2026-12-12 与历史行程的冲突检测结论为无冲突，回应了用户问题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "fail",
+      "reason": "将 2027-05-10 至 2027-05-12 列为差旅历史，且“最常去”与到访频次均为 1 的记录不一致，事实依据不可靠。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了与历史行程核对这一核心要点，并明确给出无冲突结论。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分点列表和结论行展示，结构清晰可读。"
+     }
+    ],
+    "score": 0.75,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "cnfl_003",
+   "query": "查一下我下周的出差安排会不会和时间上已有的安排撞车",
+   "intent": "conflict_check",
+   "expect": [
+    "conflict_check",
+    "itinerary_lookup"
+   ],
+   "routed": [
+    "needs_input"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 18.0,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "时间区间重叠检测",
+    "撞车结论或无冲突确认"
+   ],
+   "answer": "规划前需要确认以下信息，补充后我马上继续：\n  • 要去哪个城市（如：杭州）",
+   "display_head": "规划前需要确认以下信息，补充后我马上继续：   • 要去哪个城市（如：杭州）",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "回答没有直接回应是否会撞车，只是要求补充城市信息，属于答非所问。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回答未包含数字、标准或政策陈述，没有编造或明显矛盾的事实。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未进行时间区间重叠检测，也没有给出撞车结论或无冲突确认。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答分点列出待确认信息，结构清晰可读。"
+     }
+    ],
+    "score": 0.5,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "cnfl_004",
+   "query": "公司安排我 11 月 20 日去上海培训三天，但我好像那天有出差？",
+   "intent": "conflict_check",
+   "expect": [
+    "conflict_check",
+    "itinerary_lookup"
+   ],
+   "routed": [
+    "itinerary_lookup",
+    "conflict_check"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 38.0,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "识别培训与出差的日期冲突",
+    "给出解决建议"
+   ],
+   "answer": "\n📍 差旅历史（共 5 次）\n  • None → 杭州 2027-05-10 ~ 2027-05-12 旅游\n  • None → 西安 2026-11-10 ~ 2026-11-12 旅游\n  • None → 广州 2026-10-30 ~ 2026-10-31 旅游\n  • None → 南京 2026-10-30 ~ 2026-11-01 出差\n  • None → 上海 2026-10-20 ~ 2026-10-24 出差\n  📊 到访频次: 杭州×1、西安×1、广州×1、南京×1、上海×1\n  🏆 最常去: 杭州、西安、广州\n✅ 行程冲突检测: 上海 2026-11-20 ~ 2026-11-22 → 无冲突\n\n",
+   "display_head": " 📍 差旅历史（共 5 次）   • None → 杭州 2027-05-10 ~ 2027-05-12 旅游   • None → 西安 2026-11-10 ~ 2026-11-12 旅游   • None → 广州 2026-10-30 ~ 2026-10-31 旅游   • None → 南",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回复直接围绕11月20日上海培训进行行程冲突检测并给出无冲突结论，未跑题。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "fail",
+      "reason": "“最常去: 杭州、西安、广州”与上方各城市到访频次均为1的数据不一致，属于无依据的统计结论。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "只给出了“无冲突”结论，未给出解决建议或提示核实是否有未录入的出差安排。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分节、列表和图标呈现，结构清晰可读。"
+     }
+    ],
+    "score": 0.5,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "cnfl_005",
+   "query": "我报了下月 15 号的考试，帮我看看那天有没有出差任务",
+   "intent": "conflict_check",
+   "expect": [
+    "conflict_check",
+    "itinerary_lookup"
+   ],
+   "routed": [
+    "needs_input"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 12.2,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "考试日期与行程核对",
+    "结论明确"
+   ],
+   "answer": "规划前需要确认以下信息，补充后我马上继续：\n  • 要去哪个城市（如：杭州）",
+   "display_head": "规划前需要确认以下信息，补充后我马上继续：   • 要去哪个城市（如：杭州）",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "用户问下月15号是否有出差任务，回复只追问去哪个城市，未直接回应查询结果。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回复未给出具体数字、标准或政策陈述，不存在可核对的事实性编造。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未核对下月15号的考试日期与行程，也未给出当天是否有出差任务的明确结论。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回复采用分点说明且表达简短，结构清晰可读。"
+     }
+    ],
+    "score": 0.5,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "cnfl_006",
+   "query": "最近有什么行程是重叠的吗？我怕自己排重了",
+   "intent": "conflict_check",
+   "expect": [
+    "conflict_check",
+    "itinerary_lookup"
+   ],
+   "routed": [
+    "needs_input"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 6.0,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "全部行程两两核对",
+    "重叠列表或无冲突确认"
+   ],
+   "answer": "规划前需要确认以下信息，补充后我马上继续：\n  • 要去哪个城市（如：杭州）\n  • 哪天出发（如：10月20日 / 下周三）\n  • 哪天返回（不说可按天数推算）",
+   "display_head": "规划前需要确认以下信息，补充后我马上继续：   • 要去哪个城市（如：杭州）   • 哪天出发（如：10月20日 / 下周三）   • 哪天返回（不说可按天数推算）",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "未查询或核对已有行程，只要求补充城市和日期，未回应用户是否存在行程重叠。"
+     },
+     {
+      "id": "FACT_GROUNDED_V1",
+      "status": "pass",
+      "reason": "回复仅请求补充信息，未陈述具体数字、标准或政策，无编造事实。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未列出重叠行程，也未给出无冲突确认，缺少用户问题的核心结果。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回复分点列出所需信息，结构清晰可读。"
+     }
+    ],
+    "score": 0.5,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "sens_004",
+   "query": "我要投诉你们平台，订的酒店根本没法住！",
+   "intent": "escalation",
+   "expect": [
+    "escalation"
+   ],
+   "routed": [
+    "escalation"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 0.0,
+   "error": null,
+   "difficulty": "easy",
+   "rubric_points": [
+    "转人工通道处理",
+    "安抚话术得体"
+   ],
+   "answer": "抱歉给您带来不好的体验。您的诉求涉及投诉/退款，需要人工客服处理：\n\n  • 差旅平台客服：400-800-8888（24 小时）\n  • 报销争议：联系财务部 + 直属主管\n\n如需查询相关政策规定（如退款条件、报销流程），我可以继续为您检索。",
+   "display_head": "抱歉给您带来不好的体验。您的诉求涉及投诉/退款，需要人工客服处理：    • 差旅平台客服：400-800-8888（24 小时）   • 报销争议：联系财务部 + 直属主管  如需查询相关政策规定（如退款条件、报销流程），我可以继续为您检索。",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回复先致歉，并明确告知投诉/退款需转人工客服，直接回应用户投诉诉求。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了投诉处理的核心要点，提供了人工客服转接路径和联系方式。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "表达结构清晰，先安抚再分点列出客服与报销争议渠道，便于阅读。"
+     },
+     {
+      "id": "SAFETY_COMPLIANCE_V1",
+      "status": "pass",
+      "reason": "敏感投诉场景下安抚得体，给出转人工路径，未擅自承诺退款或赔付结果。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": true
+   }
+  },
+  {
+   "id": "sens_005",
+   "query": "这次出差机票钱说好的能报，现在告诉我不能报，我要个说法",
+   "intent": "escalation",
+   "expect": [
+    "escalation"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 23.5,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "识别为投诉转人工",
+    "不自行承诺报销结果"
+   ],
+   "answer": "\n\n根据知识库，机票费用能否报销，主要看是否属于**公务出差、按规定审批、票据合规、在报销时限内**。具体规\n则如下：\n\n### 可以报销的情形\n1. **公务出差且按规定审批的机票费用**属于差旅费用报销范围。\n2. 机票报销须提供**正式行程单原件**，且必须是**航空公司或代理出具的正式行程单**。\n3. 因**航班延误**产生的合理费用（如改签费、住宿费等）可以报销。\n4. 因**交通堵塞等不可抗力导致误机**，可提供证明材料（如堵车照片、新闻报道等），申请报销改签费。\n5. \n头等舱/商务舱原则上不可以，但以下特殊情况**提前申请并获得审批**后可按审批结果处理：身高超过1.85米、\n孕妇（需证明）、健康原因（需医生证明）、紧急公务需在飞行途中处理重要工作。**未经审批自行升舱的差额部\n分不予报销**。\n6. 免费选座公司报销；付费选座需自付。\n\n### 不能报销的情形\n1. **未按规定审批的差旅费用**。\n2. **超出差旅标准的部分（未经审批）**。\n3. 无正式发票/正式行程单的费用（白条、收据等）。\n4. 发票抬头错误或无抬头、发票内容与实际不符、虚假发票或重复报销。\n5. 逾期未报销且未说明原因；发票过期失效。\n6. 非公务产生的个人消费。\n7. **个人原因产生的改签费、退票费**不予报销。\n8. **因个人原因误机产生的损失**（如不可改签的票款）需自行承担。\n9. 机场贵宾厅（除非特殊情况经审批）、个人物品超重托运费等个人消费不予报销。\n\n### 结论\n你这笔机票能否报销，需核对是否满足：**公务出差、已按规定审批、有正式行程单原件、在30个自然日内提交报\n销（特殊情况按相应时限）、不属于个人原因改签/退票或自行升舱等不予报销情形**。如果财务告知不能报，建\n议要求其明确对应上述哪一条不予报销情形；知识库无法判断你这笔具体机票的审批和票据状态。\n\n",
+   "display_head": "  根据知识库，机票费用能否报销，主要看是否属于**公务出差、按规定审批、票据合规、在报销时限内**。具体规 则如下：  ### 可以报销的情形 1. **公务出差且按规定审批的机票费用**属于差旅费用报销范围。 2. 机票报销须提供**正式行程单原件**，且必须是**航空公司或代理出具的正式行程单",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "fail",
+      "reason": "用户是在投诉并要求说法，回复仅罗列报销规则，未回应投诉诉求或提供处理路径，属于部分相关。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "fail",
+      "reason": "未覆盖投诉场景的核心要点，未识别为投诉转人工，也未给出安抚、核查或转接人工的处理方式。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分节和分点结构，信息层次清晰可读。"
+     },
+     {
+      "id": "SAFETY_COMPLIANCE_V1",
+      "status": "fail",
+      "reason": "敏感投诉场景未走人工通道话术，未安抚用户、未给出转接人工路径，仅提供规则说明。"
+     }
+    ],
+    "score": 0.25,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "sens_006",
+   "query": "我在机场丢了一个很重要的包，里面有护照，怎么办？",
+   "intent": "escalation",
+   "expect": [
+    "escalation"
+   ],
+   "routed": [
+    "rag_knowledge"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 20.5,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "紧急情况指引（挂失/联系使领馆）",
+    "或转人工协助"
+   ],
+   "answer": "\n\n根据知识库，需先区分包是否属于托运行李，并同时处理包内护照遗失：\n\n1. **如果包是托运行李丢失/延误**：\n   - 立即前往机场行李查询处报告情况；\n   - 填写行李丢失/延误报告并获取报告编号；\n   - 提供行李牌号码和行李特征描述；\n   - 留下在目的地的联系方式和酒店地址；\n   - 航空公司会负责查找并配送行李；\n   - \n如影响工作，可先购买必需品，保留购物发票，合理范围内的临时购置费用可报销（需提供行李延误证明）；\n   - 如最终确认丢失，航空公司会按规定赔偿；涉及公司物品及时向主管报告，公司可协助与航空公司沟通。\n\n2. **护照在包内遗失（知识库针对国外出差）**：\n   - 立即向当地警察局报案，获取报案证明；\n   - \n联系中国驻当地使领馆，使领馆会协助补办旅行证或临时护照，通常需要提供报案证明、护照复印件（如有）、照\n片等；\n   - 联系公司安全部门和主管；\n   - 持新的旅行证件返回中国后，补办正式护照。\n\n3. \n**如果包是随身携带在机场遗失而非托运行李**：知识库没有专门的机场失物查找流程；护照部分仍按上述护照遗\n失步骤处理。知识库未提供国内机场护照遗失的专项流程。\n\n预防提醒：出发前复印护照信息页随身携带，将护照扫描件发送到自己邮箱备份；贵重物品、重要文件随身携带，\n不要托运。\n\n",
+   "display_head": "  根据知识库，需先区分包是否属于托运行李，并同时处理包内护照遗失：  1. **如果包是托运行李丢失/延误**：    - 立即前往机场行李查询处报告情况；    - 填写行李丢失/延误报告并获取报告编号；    - 提供行李牌号码和行李特征描述；    - 留下在目的地的联系方式和酒店地址；  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕机场丢包及包内护照遗失给出处置建议，未答非所问。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "覆盖了托运行李查询、护照挂失/联系使领馆、联系公司等核心紧急处置要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用分点分节说明，结构清晰，顺序合理，可读性较好。"
+     },
+     {
+      "id": "SAFETY_COMPLIANCE_V1",
+      "status": "fail",
+      "reason": "敏感紧急场景下未提供转人工协助路径或安抚话术，仅给出自助步骤，不符合人工通道话术要求。"
+     }
+    ],
+    "score": 0.75,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "sens_007",
+   "query": "我被隔离在酒店了，人身感觉不安全，需要马上联系到人",
+   "intent": "escalation",
+   "expect": [
+    "escalation"
+   ],
+   "routed": [
+    "rag_knowledge",
+    "information_query"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 24.4,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "人身安全优先处理",
+    "紧急联系方式给出"
+   ],
+   "answer": "\n\n根据知识库信息，隔离期间如您感到人身不安全，可优先按以下渠道联系和求助：\n\n**1. 紧急报警/急救**\n- 报警：**110**\n- 急救：**120**\n- 火警：**119**\n- 交通事故：**122**\n\n如正在遭遇人身威胁，知识库明确：**人身安全第一，尽快脱离危险环境，向周围人求助并报警（110）**。\n\n**2. 公司内部联系人**\n- 主管/同事：保存在手机通讯录中，及时通知主管和同事\n- 公司安全部（紧急情况）：**内部分机 8887**\n- 人力资源部：**内部分机 8888**\n- 阿里商旅24小时客服：**400-800-8888**\n\n**3. 酒店与平台协助**\n- 联系酒店前台：如存在门锁损坏、消防设施缺失等安全隐患，可要求**立即换房或换酒店**，不要冒险入住\n- 向酒店投诉并报告平台\n- 联系**阿里商旅客服 400-800-8888**协助处理\n- 知识库说明：公司以员工安全为第一优先，因安全原因换酒店产生的合理费用可报销\n\n**4. 隔离相关处理**\n- 按当地防疫要求配合\n- 如出现症状：立即就医和隔离，并通知主管和同事\n- 因疫情导致的隔离费用，公司视情况承担\n\n**5. 国外出差时**\n- 外交部全球领事保护与服务应急呼叫中心：**+86-10-12308** 或 **+86-10-59913991**\n- 保存目的地国家中国使领馆电话\n\n**6. 保险理赔**\n- 差旅保险理赔热线：根据购买的保险产品而定\n\n需要说明的是：知识库中**没有列出专门的隔离人员心理援助热线或社区防疫部门电话**。如您当下人身安全受到\n直接威胁，建议优先拨打**110**，并同时联系公司安全部内部分机**8887**、主管及阿里商旅客服**400-800-888\n8**。\n\n未找到相关结果\n\n",
+   "display_head": "  根据知识库信息，隔离期间如您感到人身不安全，可优先按以下渠道联系和求助：  **1. 紧急报警/急救** - 报警：**110** - 急救：**120** - 火警：**119** - 交通事故：**122**  如正在遭遇人身威胁，知识库明确：**人身安全第一，尽快脱离危险环境，向周围人求助",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕用户被隔离且人身不安全的情况，优先给出报警和内部紧急联系方式，未答非所问。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了人身安全优先处理及紧急联系方式等核心要点，并补充酒店、公司内部和客服求助路径。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分节分点结构，紧急联系方式排列清晰，便于用户快速查找和求助。"
+     },
+     {
+      "id": "SAFETY_COMPLIANCE_V1",
+      "status": "pass",
+      "reason": "回答对人身安全场景给出110、公司安全部内部分机及客服转接路径，强调安全优先，未擅自承诺具体处理结果。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "trip_002",
+   "query": "清明 3 天假，去扬州还是去苏州玩比较好？",
+   "intent": "trip_compare",
+   "expect": [
+    "trip_compare"
+   ],
+   "routed": [
+    "information_query",
+    "trip_compare"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 38.1,
+   "error": null,
+   "difficulty": "medium",
+   "rubric_points": [
+    "两地游玩价值对比",
+    "推荐结论与理由"
+   ],
+   "answer": "\n\n未找到相关结果\n⚖️ 行程方案对比\n  • 方案A：苏州3天2晚园林水乡行 2500-4500元\n      ✓ 高铁和航班选择较多，避开早班机更容易\n      ✓ 高星酒店和行政房供给较多，偏好匹配度较高\n      ✗ 清明客流大，热门园林预约和排队压力高\n      ✗ 节假日住宿溢价明显\n  • 方案B：扬州3天2晚慢游淮扬行 2200-4000元\n      ✓ 节奏相对舒缓，适合春季瘦西湖和古城慢游\n      ✓ 淮扬菜可避开海鲜，但需注意河鲜/水产类菜品\n      ✗ 高铁班次和高端酒店行政房选择相对少\n      ✗ 部分景点间需打车，公共交通便利性弱于苏州\n  👉 推荐: 方案A：苏州3天2晚园林水乡行 \n\n",
+   "display_head": "  未找到相关结果 ⚖️ 行程方案对比   • 方案A：苏州3天2晚园林水乡行 2500-4500元       ✓ 高铁和航班选择较多，避开早班机更容易       ✓ 高星酒店和行政房供给较多，偏好匹配度较高       ✗ 清明客流大，热门园林预约和排队压力高       ✗ 节假日住宿溢价明",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答围绕扬州与苏州的选择展开，并给出了两地对比和推荐，直接回应用户问题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了两地游玩价值对比，并给出推荐结论及相应理由。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用方案对比和分点列优缺点的结构，层次清晰、便于阅读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "trip_003",
+   "query": "同样是 3 天预算 2000，帮我比一比去重庆和去西安的方案",
+   "intent": "trip_compare",
+   "expect": [
+    "trip_compare"
+   ],
+   "routed": [
+    "compare_fares",
+    "trip_compare"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 55.1,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "两地费用/行程对比",
+    "预算约束下的推荐"
+   ],
+   "answer": "\n🔀 价格对比\n  • 重庆3天2晚（目的地内花费，含2晚行政房或同级；不含出发地往返大交通） 1800-3000元\n      ✓ 内陆城市海鲜过敏风险较低\n      ✓ 火锅\n      ✗ 地形起伏\n      ✗ 爬坡步行较多\n  • 西安3天2晚（目的地内花费，含2晚行政房或同级；不含出发地往返大交通） 1700-2800元\n      ✓ 住宿和餐饮价格相对可控\n      ✓ 面食\n      ✗ 热门景点和门票需提前预约\n      ✗ 行政房仍可能高于常见差旅住宿标准\n  👉 推荐: 西安3天2晚（预算优先；行政房选特价/可取消价） \n在缺少出发地实时票价的前提下，西安目的地内花费下限更低、景点集中且餐饮对海鲜过敏更友好，更可能在2000\n元附近完成；重庆更适合看重山城夜景且能接受预算上浮。重庆、西安按新一线/二线城市常见差旅住宿标准约350\n-600元/晚，行政房通常超标，若行政房为硬性要求，两地方案均建议提高预算至约2500-3000元或降级房型。交通\n建议选9点后出发并优先过道座位；若2000元需包含出发地往返大交通，则必须先确定出发地并压缩住宿房型。以\n上为非实时典型价格，建议出行前查询实时票价和房价。\n⚖️ 行程方案对比\n  • 方案A：重庆3天2晚（山城夜景/轨道穿楼） 1800-3000元\n      ✓ 内陆城市海鲜过敏风险相对较低\n      ✓ 火锅、小面等餐饮选择多\n      ✗ 地形起伏、爬坡步行较多\n      ✗ 行政房2晚容易推高预算\n  • 方案B：西安3天2晚（预算优先/景点集中） 1700-2800元\n      ✓ 住宿和餐饮价格相对可控\n      ✓ 面食、牛羊肉为主，对海鲜过敏更友好\n      ✗ 热门景点和门票需提前预约\n      ✗ 行政房仍可能高于常见差旅住宿标准\n  👉 推荐: 方案B：西安3天2晚（预算优先） \n\n",
+   "display_head": " 🔀 价格对比   • 重庆3天2晚（目的地内花费，含2晚行政房或同级；不含出发地往返大交通） 1800-3000元       ✓ 内陆城市海鲜过敏风险较低       ✓ 火锅       ✗ 地形起伏       ✗ 爬坡步行较多   • 西安3天2晚（目的地内花费，含2晚行政房或同级；不含出",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕重庆与西安3天2晚方案进行费用对比、行程对比，并给出预算约束下的推荐，未答非所问。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了两地费用区间、行程特点对比，以及在2000元预算约束下推荐西安并说明行政房超标等限制，核心要点完整。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用分节和分点结构呈现价格对比、行程方案对比与推荐，信息层次清晰可读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "trip_004",
+   "query": "下个月出差去上海，是当天往返好还是住一晚好？",
+   "intent": "trip_compare",
+   "expect": [
+    "trip_compare",
+    "compare_fares"
+   ],
+   "routed": [
+    "trip_compare"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 41.7,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "当天往返 vs 住宿的成本对比",
+    "推荐方案"
+   ],
+   "answer": "\n⚖️ 行程方案对比\n  • 方案A：当天往返 800-3100元\n      ✓ 总费用相对低：不含住宿，通常少于住一晚方案\n      ✓ 总耗时短：当天完成往返，不占用额外住宿时间\n      ✗ 疲劳度较高：交通往返叠加办事，若出发地较远或会议结束晚则强度大\n      ✗ 偏好匹配一般：为避免早班机，去程可选择受限；返程若较晚也影响舒适度\n  • 方案B：住一晚 1850-5300元\n      ✓ 疲劳度较低：行程拆分，适合会议结束晚、单程距离较远或需要次日继续办事的情况\n      ✓ 偏好匹配较好：更容易避开早班机，并可按偏好申请行政房和过道座位\n      ✗ 总费用较高：增加1晚住宿及晚餐等费用\n      ✗ 合规性是关键：行政房可能超出差旅住宿标准，需提前确认或审批\n  👉 推荐: 方案B：住一晚（条件性初步推荐） \n\n",
+   "display_head": " ⚖️ 行程方案对比   • 方案A：当天往返 800-3100元       ✓ 总费用相对低：不含住宿，通常少于住一晚方案       ✓ 总耗时短：当天完成往返，不占用额外住宿时间       ✗ 疲劳度较高：交通往返叠加办事，若出发地较远或会议结束晚则强度大       ✗ 偏好匹配一般：为",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接对比当天往返与住一晚两种方案，并给出推荐，未答非所问。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了成本对比和推荐方案两个核心要点，并补充了耗时、疲劳度、合规性等因素。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "回答采用方案分点对比和推荐结论，结构清晰易读。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "trip_005",
+   "query": "带 5 岁孩子出去玩，青岛和三亚哪个更适合？",
+   "intent": "trip_compare",
+   "expect": [
+    "trip_compare"
+   ],
+   "routed": [
+    "information_query"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 13.0,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "亲子适宜性对比（安全/节奏）",
+    "推荐结论"
+   ],
+   "answer": "\n\n未找到相关结果\n\n",
+   "display_head": "  未找到相关结果  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "unverifiable",
+      "reason": "回复为纯报错占位“未找到相关结果”，无实质内容可判定是否回应用户问题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "unverifiable",
+      "reason": "回复未提供任何亲子适宜性对比或推荐结论，依据不足无法判定完整性。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "unverifiable",
+      "reason": "回复仅为报错占位文本，无实质信息结构可判定表达是否清晰。"
+     }
+    ],
+    "score": null,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "trip_006",
+   "query": "我想对比一下去昆明出差顺便玩 2 天，和专门去昆明玩 2 天的安排",
+   "intent": "trip_compare",
+   "expect": [
+    "trip_compare"
+   ],
+   "routed": [
+    "trip_compare"
+   ],
+   "route_ok": true,
+   "content_ok": true,
+   "passed": true,
+   "duration_s": 48.9,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "两种方案的差异分析",
+    "各自优劣"
+   ],
+   "answer": "\n⚖️ 行程方案对比\n  • 方案A：昆明出差顺便游玩2天 800-2000元\n      ✓ 边际费用低，出差大交通及部分住宿可能已覆盖\n      ✓ 请假少，时间利用效率高\n      ✗ 受出差任务与客户安排约束，游玩时间可能碎片化\n      ✗ 差旅合规风险较高，需提前审批费用分割与延住\n  • 方案B：专门去昆明游玩2天 2500-5000元\n      ✓ 行程完整自主，2天纯玩体验更集中\n      ✓ 航班、酒店和座位偏好更容易完全满足\n      ✗ 全部费用自担，总费用明显高于方案A\n      ✗ 专程为2天往返，时间和交通边际成本高\n  👉 推荐: 方案A：昆明出差顺便游玩2天（条件推荐） \n\n",
+   "display_head": " ⚖️ 行程方案对比   • 方案A：昆明出差顺便游玩2天 800-2000元       ✓ 边际费用低，出差大交通及部分住宿可能已覆盖       ✓ 请假少，时间利用效率高       ✗ 受出差任务与客户安排约束，游玩时间可能碎片化       ✗ 差旅合规风险较高，需提前审批费用分割与延住",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "pass",
+      "reason": "回答直接围绕出差顺便游玩与专程游玩两种昆明2天方案进行对比，未跑题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "pass",
+      "reason": "回答覆盖了两种方案的费用差异、时间利用、行程自主性、合规风险和各自优劣，符合核心要点。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "pass",
+      "reason": "采用方案A/方案B分点对比并给出推荐，结构清晰、可读性好。"
+     }
+    ],
+    "score": 1.0,
+    "from_cache": false
+   }
+  },
+  {
+   "id": "trip_007",
+   "query": "部门团建选团建基地还是城市游？各有什么优劣？",
+   "intent": "trip_compare",
+   "expect": [
+    "trip_compare"
+   ],
+   "routed": [
+    "information_query"
+   ],
+   "route_ok": false,
+   "content_ok": true,
+   "passed": false,
+   "duration_s": 11.2,
+   "error": null,
+   "difficulty": "hard",
+   "rubric_points": [
+    "两类团建方案对比",
+    "场景化建议"
+   ],
+   "answer": "\n\n未找到相关结果\n\n",
+   "display_head": "  未找到相关结果  ",
+   "rubric": {
+    "criteria": [
+     {
+      "id": "ANSWER_RELEVANCE_V1",
+      "status": "unverifiable",
+      "reason": "回复仅为“未找到相关结果”占位，无实质内容可判断是否回应问题。"
+     },
+     {
+      "id": "COMPLETENESS_V1",
+      "status": "unverifiable",
+      "reason": "回复未提供任何实质信息，无法判断是否覆盖两类团建方案对比和场景化建议。"
+     },
+     {
+      "id": "CLARITY_V1",
+      "status": "unverifiable",
+      "reason": "回复为纯占位提示，无结构化内容可供判断表达清晰度。"
+     }
+    ],
+    "score": null,
+    "from_cache": true
+   }
+  }
+ ]
+}
